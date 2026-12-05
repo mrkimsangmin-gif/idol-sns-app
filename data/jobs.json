@@ -2,17 +2,6 @@
   "status": "success",
   "data": [
     {
-      "id": 1493,
-      "company": "초이크리에이티브랩",
-      "position": "현장 매니저-아티스트 일정관리 및 수행 업무",
-      "category": "매니지먼트",
-      "career": "경력",
-      "location": "서울 양천구 오목로 311 (목동) 6층(목동,초이랩빌딩)",
-      "deadline": "2026-12-04",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50300382",
-      "source": "잡코리아"
-    },
-    {
       "id": 1320,
       "company": "스트레인지랩",
       "position": "사무보조",
@@ -376,6 +365,17 @@
       "source": "잡코리아"
     },
     {
+      "id": 1582,
+      "company": "CJ ENM",
+      "position": "일본 콘서트 기획/제작 경력채용",
+      "category": "해외사업",
+      "career": "무관",
+      "location": "서울 마포구 상암산로 66 (상암동, CJENMCENTER)",
+      "deadline": "2026-12-13",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486864",
+      "source": "잡코리아"
+    },
+    {
       "id": 1376,
       "company": "모드하우스",
       "position": "팬 커뮤니케이션 담당자",
@@ -417,6 +417,17 @@
       "location": "서울 마포구",
       "deadline": "2026-12-15",
       "url": "https://yg-entertainment.recruiter.co.kr/career/jobs/136298",
+      "source": "기타"
+    },
+    {
+      "id": 1578,
+      "company": "SM엔터테인먼트",
+      "position": "글로벌 마케팅 센터 전략운영 담당자 채용 (경력)",
+      "category": "마케팅",
+      "career": "경력",
+      "location": "서울 성동구 (SM사옥)",
+      "deadline": "2026-12-15",
+      "url": "https://recruit.smentertainment.com/ko/o/247452",
       "source": "기타"
     },
     {
@@ -747,6 +758,17 @@
       "location": "서울 성동구 상원길 50-25 (성수동1가) 주식회사 에이티알피",
       "deadline": "2026-12-31",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482451",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1580,
+      "company": "스타쉽엔터테인먼트",
+      "position": "[스타쉽엔터테인먼트] 인사운영 (주니어) 채용",
+      "category": "경영지원",
+      "career": "무관",
+      "location": "서울 강남구 삼성로146길 4-5 (청담동)",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487614",
       "source": "잡코리아"
     },
     {
@@ -1089,17 +1111,6 @@
       "deadline": "상시채용",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49992532",
       "source": "잡코리아"
-    },
-    {
-      "id": 1222,
-      "company": "SOURCE MUSIC",
-      "position": "의상자산관리*",
-      "category": "영업",
-      "career": "무관",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/237293",
-      "source": "하이브"
     },
     {
       "id": 1223,
@@ -1916,17 +1927,6 @@
       "source": "사람인"
     },
     {
-      "id": 1456,
-      "company": "JYP엔터테인먼트",
-      "position": "[JYP ENTERTAINMENT] 전략 투자 (경력)",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 강동구 (JYP Center)",
-      "deadline": "상시채용",
-      "url": "https://recruit-apply.jype.com/o/229274",
-      "source": "기타"
-    },
-    {
       "id": 1457,
       "company": "JYP엔터테인먼트",
       "position": "[JYP ENTERTAINMENT] 공연기획 (경력)",
@@ -1957,17 +1957,6 @@
       "location": "서울 강동구 (JYP Center)",
       "deadline": "상시채용",
       "url": "https://recruit-apply.jype.com/o/236048",
-      "source": "기타"
-    },
-    {
-      "id": 1463,
-      "company": "JYP엔터테인먼트",
-      "position": "[JYP ENTERTAINMENT] IT 보안 (경력)",
-      "category": "IT",
-      "career": "경력",
-      "location": "서울 강동구 (JYP Center)",
-      "deadline": "상시채용",
-      "url": "https://recruit-apply.jype.com/o/241967",
       "source": "기타"
     },
     {
@@ -2420,6 +2409,72 @@
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/247380",
       "source": "하이브"
+    },
+    {
+      "id": 1579,
+      "company": "CJ ENM",
+      "position": "[Mnet Plus] CS Manager 경력채용",
+      "category": "기타",
+      "career": "무관",
+      "location": "서울 마포구 상암산로 66 (상암동, CJENMCENTER)",
+      "deadline": "상시채용",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487924",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1581,
+      "company": "판타지오",
+      "position": "[판타지오]각 분야 신입 및 경력 채용",
+      "category": "기타",
+      "career": "무관",
+      "location": "서울 강남구 삼성로 648 (삼성동)",
+      "deadline": "상시채용",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487042",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1583,
+      "company": "하이브",
+      "position": "[HYBE] 글로벌 규제 대응 담당",
+      "category": "기타",
+      "career": "무관",
+      "location": "서울 용산구 한강대로 42 (한강로3가, 용산트레이드센터)",
+      "deadline": "상시채용",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486518",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1584,
+      "company": "하이브",
+      "position": "Finance & Accounting Assistant Manager",
+      "category": "매니지먼트",
+      "career": "경력 3년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247526",
+      "source": "하이브"
+    },
+    {
+      "id": 1585,
+      "company": "DRIMAGE-A스튜디오",
+      "position": "아트 컨셉·리소스 제작",
+      "category": "디자인",
+      "career": "경력 1년 이상",
+      "location": "서울 강남구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247522",
+      "source": "하이브"
+    },
+    {
+      "id": 1586,
+      "company": "HYBE",
+      "position": "글로벌 규제 대응 담당",
+      "category": "해외사업",
+      "career": "경력 7~10년",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247457",
+      "source": "하이브"
     }
   ],
   "categories": [
@@ -2435,5 +2490,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-04T09:36:42.214223"
+  "updatedAt": "2026-12-05T09:37:12.442410"
 }
