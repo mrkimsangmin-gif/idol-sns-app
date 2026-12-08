@@ -2,72 +2,6 @@
   "status": "success",
   "data": [
     {
-      "id": 1332,
-      "company": "빌리프랩",
-      "position": "Visual Creative",
-      "category": "디자인",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137493",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1333,
-      "company": "빌리프랩",
-      "position": "브랜드디자인",
-      "category": "디자인",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137484",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1334,
-      "company": "빌리프랩",
-      "position": "아티스트 운영 및 커뮤니케이션 담당자",
-      "category": "영업",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137461",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1335,
-      "company": "빌리프랩",
-      "position": "정산관리",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137458",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1336,
-      "company": "빌리프랩",
-      "position": "아티스트마케팅 Sr.",
-      "category": "마케팅",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137449",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1337,
-      "company": "언코어",
-      "position": "녹음실 사운드엔지니어",
-      "category": "프로듀싱",
-      "career": "경력",
-      "location": "서울 강남구",
-      "deadline": "2026-12-07",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50137183",
-      "source": "잡코리아"
-    },
-    {
       "id": 1521,
       "company": "더뮤즈엔터테인먼트",
       "position": "[더뮤즈엔터테인먼트] Visual & Art Team 팀원 채용(경력)",
@@ -464,6 +398,28 @@
       "source": "잡코리아"
     },
     {
+      "id": 1587,
+      "company": "SM엔터테인먼트",
+      "position": "중화권 음원 유통 및 사업개발 담당자 채용 (경력)",
+      "category": "영업",
+      "career": "경력",
+      "location": "서울 성동구 (SM사옥)",
+      "deadline": "2026-12-21",
+      "url": "https://recruit.smentertainment.com/ko/o/246553",
+      "source": "기타"
+    },
+    {
+      "id": 1589,
+      "company": "에스엠엔터테인먼트",
+      "position": "[SM Entertainment] 중화권 음원 유통 및 사업개발 담당자 채용 (경력)",
+      "category": "영업",
+      "career": "무관",
+      "location": "서울 성동구 왕십리로 83-21 (성수동1가, 아크로서울포레스트) 에스엠엔터테인먼트",
+      "deadline": "2026-12-21",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50500319",
+      "source": "잡코리아"
+    },
+    {
       "id": 1429,
       "company": "하이브",
       "position": "[HYBE Global Label Services] 사업관리",
@@ -706,6 +662,17 @@
       "source": "잡코리아"
     },
     {
+      "id": 1588,
+      "company": "씨나인이엔티",
+      "position": "[C9엔터테인먼트] [매니저] 신입/경력 정규직 채용",
+      "category": "매니지먼트",
+      "career": "무관",
+      "location": "서울 중랑구 동일로 606 (면목동)",
+      "deadline": "2027-01-07",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50500714",
+      "source": "잡코리아"
+    },
+    {
       "id": 1517,
       "company": "에프엔씨엔터테인먼트",
       "position": "[FNC Ent.] TEAM FTISLAND 본부 채용",
@@ -825,28 +792,6 @@
       "deadline": "2027-01-30",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50470244",
       "source": "잡코리아"
-    },
-    {
-      "id": 1166,
-      "company": "HYBE CHINA",
-      "position": "중국 아티스트/캐릭터 IP 팝업스토어 운영 PM (Project Manager)",
-      "category": "마케팅",
-      "career": "경력 3~8년",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/236004",
-      "source": "하이브"
-    },
-    {
-      "id": 1167,
-      "company": "HYBE CHINA",
-      "position": "중국 음원유통 & 프로모션",
-      "category": "마케팅",
-      "career": "경력 2년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/235760",
-      "source": "하이브"
     },
     {
       "id": 1178,
@@ -1795,28 +1740,6 @@
       "source": "사람인"
     },
     {
-      "id": 1457,
-      "company": "JYP엔터테인먼트",
-      "position": "[JYP ENTERTAINMENT] 공연기획 (경력)",
-      "category": "영업",
-      "career": "경력",
-      "location": "서울 강동구 (JYP Center)",
-      "deadline": "상시채용",
-      "url": "https://recruit-apply.jype.com/o/229259",
-      "source": "기타"
-    },
-    {
-      "id": 1458,
-      "company": "JYP엔터테인먼트",
-      "position": "[JYP ENTERTAINMENT] MD 기획 (경력)",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 강동구 (JYP Center)",
-      "deadline": "상시채용",
-      "url": "https://recruit-apply.jype.com/o/229253",
-      "source": "기타"
-    },
-    {
       "id": 1459,
       "company": "JYP엔터테인먼트",
       "position": "[Blue Garage] IPX / 생산 MD",
@@ -2343,6 +2266,28 @@
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/247457",
       "source": "하이브"
+    },
+    {
+      "id": 1590,
+      "company": "Weverse Company",
+      "position": "커머스 서비스 기획",
+      "category": "기타",
+      "career": "경력 8년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247679",
+      "source": "하이브"
+    },
+    {
+      "id": 1591,
+      "company": "Weverse Company",
+      "position": "CX/CS 운영 전략",
+      "category": "영업",
+      "career": "경력 4년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247605",
+      "source": "하이브"
     }
   ],
   "categories": [
@@ -2358,5 +2303,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-07T09:36:03.876989"
+  "updatedAt": "2026-12-08T09:35:38.442649"
 }
