@@ -794,39 +794,6 @@
       "source": "잡코리아"
     },
     {
-      "id": 1178,
-      "company": "HYBE CHINA",
-      "position": "아티스트 프로모션",
-      "category": "마케팅",
-      "career": "경력 3년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/236249",
-      "source": "하이브"
-    },
-    {
-      "id": 1185,
-      "company": "에프앤에프엔터테인먼트",
-      "position": "제작사업부문",
-      "category": "프로듀싱",
-      "career": "경력",
-      "location": "서울",
-      "deadline": "상시채용",
-      "url": "https://www.jobkorea.co.kr//Company/49132228/Recruit",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1186,
-      "company": "에프앤에프엔터테인먼트",
-      "position": "제작사업부문",
-      "category": "프로듀싱",
-      "career": "경력",
-      "location": "서울 강남구",
-      "deadline": "상시채용",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/49948846",
-      "source": "잡코리아"
-    },
-    {
       "id": 1188,
       "company": "NEWEPICBASE",
       "position": "앨범기획",
@@ -1044,17 +1011,6 @@
       "location": "경기도 성남시",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/238318",
-      "source": "하이브"
-    },
-    {
-      "id": 1264,
-      "company": "Weverse Company",
-      "position": "멤버십 서비스 운영",
-      "category": "영업",
-      "career": "경력 3년 이상",
-      "location": "경기도 성남시",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/238315",
       "source": "하이브"
     },
     {
@@ -1784,17 +1740,6 @@
       "source": "사람인"
     },
     {
-      "id": 1478,
-      "company": "DRIMAGE-KORE스튜디오",
-      "position": "게임기획",
-      "category": "기타",
-      "career": "경력 3년 이상",
-      "location": "서울 강남구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/242436",
-      "source": "하이브"
-    },
-    {
       "id": 1482,
       "company": "리스트 정렬 순서 선택",
       "position": "전체 68건",
@@ -1990,17 +1935,6 @@
       "location": "서울 용산구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/243733",
-      "source": "하이브"
-    },
-    {
-      "id": 1518,
-      "company": "DRIMAGE",
-      "position": "MMORPG 게임 커뮤니티 매니저*",
-      "category": "마케팅",
-      "career": "무관",
-      "location": "서울 강남구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/244113",
       "source": "하이브"
     },
     {
@@ -2288,6 +2222,28 @@
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/247605",
       "source": "하이브"
+    },
+    {
+      "id": 1592,
+      "company": "Weverse Company",
+      "position": "백엔드개발 (팬참여플랫폼)",
+      "category": "IT",
+      "career": "경력 1년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/247756",
+      "source": "하이브"
+    },
+    {
+      "id": 1593,
+      "company": "Blue Garage",
+      "position": "AI Artist / AI Research Engineer (LLM)",
+      "category": "IT",
+      "career": "무관",
+      "location": "서울 강동구",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/247721",
+      "source": "JYP엔터테인먼트"
     }
   ],
   "categories": [
@@ -2303,5 +2259,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-08T09:35:38.442649"
+  "updatedAt": "2026-12-09T09:35:48.068282"
 }
