@@ -2,61 +2,6 @@
   "status": "success",
   "data": [
     {
-      "id": 1341,
-      "company": "하이브",
-      "position": "스토리 IP 콘텐츠 마케팅",
-      "category": "마케팅",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-11",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50153348",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1342,
-      "company": "하이브",
-      "position": "SNS운영",
-      "category": "마케팅",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-11",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50153308",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1345,
-      "company": "모드하우스",
-      "position": "매니지먼트 로드매니저",
-      "category": "매니지먼트",
-      "career": "무관",
-      "location": "서울 강남구",
-      "deadline": "2026-12-11",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50149085",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1346,
-      "company": "모드하우스",
-      "position": "CS 담당자",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 강남구",
-      "deadline": "2026-12-11",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50149072",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1349,
-      "company": "플레디스엔터테인먼트",
-      "position": "Visual Creative",
-      "category": "디자인",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "2026-12-11",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50146497",
-      "source": "잡코리아"
-    },
-    {
       "id": 1352,
       "company": "알비더블유",
       "position": "카페 오버더레인보우 사원",
@@ -519,6 +464,17 @@
       "source": "잡코리아"
     },
     {
+      "id": 1600,
+      "company": "큐브엔터테인먼트",
+      "position": "제작기획팀",
+      "category": "기타",
+      "career": "경력",
+      "location": "",
+      "deadline": "2026-12-27",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513223",
+      "source": "잡코리아"
+    },
+    {
       "id": 1468,
       "company": "언코어",
       "position": "[언코어] Visual Creative 담당자 채용 (경력)",
@@ -737,6 +693,17 @@
       "deadline": "2027-01-11",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55553204&location=ts&searchword=%EC%96%B8%EC%BD%94%EC%96%B4&searchType=search&paid_fl=n&search_uuid=422ee1a9-dde8-48f4-b15b-391101f5e50e",
       "source": "사람인"
+    },
+    {
+      "id": 1599,
+      "company": "쓰리와이코프레이션",
+      "position": "아이돌 콘텐츠 제작 PD",
+      "category": "영상",
+      "career": "무관",
+      "location": "서울 강남구",
+      "deadline": "2027-01-11",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526949",
+      "source": "잡코리아"
     },
     {
       "id": 1545,
@@ -1047,17 +1014,6 @@
       "source": "잡코리아"
     },
     {
-      "id": 1305,
-      "company": "HYBE IPX",
-      "position": "라이선스 상품 개발(디자인 감수)",
-      "category": "디자인",
-      "career": "경력 3년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/239151",
-      "source": "하이브"
-    },
-    {
       "id": 1306,
       "company": "스타쉽엔터테인먼트",
       "position": "가수 매니저 채용",
@@ -1089,17 +1045,6 @@
       "deadline": "상시채용",
       "url": "https://recruit-apply.jype.com/o/239008",
       "source": "JYP엔터테인먼트"
-    },
-    {
-      "id": 1317,
-      "company": "HYBE INDIA",
-      "position": "Receptionist & Office Administrator",
-      "category": "기타",
-      "career": "경력 3년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/239588",
-      "source": "하이브"
     },
     {
       "id": 1339,
@@ -2178,6 +2123,17 @@
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/248090",
       "source": "하이브"
+    },
+    {
+      "id": 1601,
+      "company": "Weverse Company",
+      "position": "보건관리자*",
+      "category": "경영지원",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/248220",
+      "source": "하이브"
     }
   ],
   "categories": [
@@ -2193,5 +2149,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-11T09:36:11.747847"
+  "updatedAt": "2026-12-12T09:33:55.068568"
 }
