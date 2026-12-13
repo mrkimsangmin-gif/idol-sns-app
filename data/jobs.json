@@ -2,61 +2,6 @@
   "status": "success",
   "data": [
     {
-      "id": 1352,
-      "company": "알비더블유",
-      "position": "카페 오버더레인보우 사원",
-      "category": "기타",
-      "career": "무관",
-      "location": "서울 광진구",
-      "deadline": "2026-12-12",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50159419",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1353,
-      "company": "앤유엔터",
-      "position": "신인개발팀",
-      "category": "신인개발",
-      "career": "무관",
-      "location": "서울 서초구",
-      "deadline": "2026-12-12",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50157948",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1526,
-      "company": "더뮤즈엔터테인먼트",
-      "position": "[더뮤즈엔터테인먼트] 광고 담당자 채용 (경력)",
-      "category": "마케팅",
-      "career": "무관",
-      "location": "서울 강남구",
-      "deadline": "2026-12-12",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55555035&location=ts&searchword=%EB%8D%94%EB%AE%A4%EC%A6%88%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8&searchType=search&paid_fl=n&search_uuid=623683ed-9dcc-4914-b918-0122793f7137",
-      "source": "사람인"
-    },
-    {
-      "id": 1529,
-      "company": "온원엔터테인먼트",
-      "position": "온원엔터테인먼트 오디선진행 주말알바",
-      "category": "기타",
-      "career": "무관",
-      "location": "서울 강남구 테헤란로44길 5 (역삼동) 대아빌딩4층",
-      "deadline": "2026-12-12",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357567",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1535,
-      "company": "아이에스티엔터테인먼트",
-      "position": "[IST엔터테인먼트] Video Content Manager (마케팅팀 · 영상)",
-      "category": "마케팅",
-      "career": "경력",
-      "location": "서울 강남구 학동로25길 37 (논현동) 2층",
-      "deadline": "2026-12-12",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362210",
-      "source": "잡코리아"
-    },
-    {
       "id": 1360,
       "company": "씨나인이엔티",
       "position": "영상팀(영상 제작/ 영상편집)",
@@ -549,6 +494,17 @@
       "location": "서울 강남구 삼성로146길 4-5 (청담동)",
       "deadline": "2026-12-31",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487614",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1602,
+      "company": "에프앤에프엔터테인먼트",
+      "position": "인사총무",
+      "category": "경영지원",
+      "career": "경력",
+      "location": "서울 강남구",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526326",
       "source": "잡코리아"
     },
     {
@@ -2149,5 +2105,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-12T09:33:55.068568"
+  "updatedAt": "2026-12-13T09:33:24.486240"
 }
