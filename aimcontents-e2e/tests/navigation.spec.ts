@@ -70,7 +70,7 @@ test.describe('전 메뉴 E2E 4-Gate 정상 작동 검증 (Desktop & Mobile)', (
 
       // 모바일 환경일 경우 햄버거 메뉴 먼저 클릭
       if (isMobile) {
-        const menuButton = page.locator('button[aria-label*="menu"], button[aria-label*="메뉴"], .hamburger, .mobile-menu-btn');
+        const menuButton = page.locator('.navbar-toggler, button[aria-label*="Toggle navigation"], button[aria-label*="menu"], button[aria-label*="메뉴"], .hamburger, .mobile-menu-btn');
         if (await menuButton.first().isVisible()) {
           await menuButton.first().click({ force: true });
           await page.waitForTimeout(300);

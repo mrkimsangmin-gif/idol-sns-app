@@ -59,7 +59,7 @@ test.describe('실시간 엔터뉴스 UI 섹션', () => {
   test('뉴스가 로딩되거나 로딩 메시지가 표시되어야 함', async ({ page }) => {
     // 로딩 중 또는 뉴스 아이템 확인
     const loadingText = page.locator('text=뉴스를 불러오는 중');
-    const newsItems = page.locator('[class*="news"], article, [class*="item"]');
+    const newsItems = page.locator('#newsContainer .card, #newsContainer a, #newsContainer > div');
 
     // 최대 10초 대기
     await page.waitForTimeout(3000);
@@ -74,9 +74,16 @@ test.describe('실시간 엔터뉴스 UI 섹션', () => {
 
 test.describe('중국 도우인 인기 챌린지 섹션', () => {
   
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, isMobile }) => {
     await page.goto('/');
     await page.waitForLoadState('networkidle');
+    if (isMobile) {
+      const toggler = page.locator('.navbar-toggler').first();
+      if (await toggler.isVisible()) {
+        await toggler.click();
+        await page.waitForTimeout(300);
+      }
+    }
     await page.click('text=중국트렌드');
     await page.waitForTimeout(500);
   });
@@ -101,9 +108,16 @@ test.describe('중국 도우인 인기 챌린지 섹션', () => {
 
 test.describe('K-POP 링크 모음 섹션', () => {
   
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, isMobile }) => {
     await page.goto('/');
     await page.waitForLoadState('networkidle');
+    if (isMobile) {
+      const toggler = page.locator('.navbar-toggler').first();
+      if (await toggler.isVisible()) {
+        await toggler.click();
+        await page.waitForTimeout(300);
+      }
+    }
     await page.click('text=링크모음');
     await page.waitForTimeout(500);
   });
@@ -116,9 +130,16 @@ test.describe('K-POP 링크 모음 섹션', () => {
 
 test.describe('컴백/데뷔 일정 섹션', () => {
   
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, isMobile }) => {
     await page.goto('/');
     await page.waitForLoadState('networkidle');
+    if (isMobile) {
+      const toggler = page.locator('.navbar-toggler').first();
+      if (await toggler.isVisible()) {
+        await toggler.click();
+        await page.waitForTimeout(300);
+      }
+    }
     await page.click('text=컴백일정');
     await page.waitForTimeout(500);
   });

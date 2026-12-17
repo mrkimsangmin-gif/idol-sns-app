@@ -8,9 +8,16 @@ import { test, expect } from '@playwright/test';
  */
 test.describe('채용정보 섹션', () => {
   
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, isMobile }) => {
     await page.goto('/');
     await page.waitForLoadState('networkidle');
+    if (isMobile) {
+      const toggler = page.locator('.navbar-toggler').first();
+      if (await toggler.isVisible()) {
+        await toggler.click();
+        await page.waitForTimeout(300);
+      }
+    }
     // 채용정보 섹션으로 이동
     await page.click('text=채용정보');
     await page.waitForTimeout(500);
