@@ -42,11 +42,18 @@ test.describe('엔터뉴스 데이터 신선도 헬스체크 (API/Data SLA)', ()
  */
 test.describe('실시간 엔터뉴스 UI 섹션', () => {
   
-  test.beforeEach(async ({ page }) => {
+  test.beforeEach(async ({ page, isMobile }) => {
     await page.goto('/');
     await page.waitForLoadState('networkidle');
     // 상단 다국어 배너(#lang-suggest-banner)가 클릭을 가로채지 못하도록 CSS 무력화 주입
     await page.addStyleTag({ content: '#lang-suggest-banner { display: none !important; }' }).catch(() => {});
+    if (isMobile) {
+      const toggler = page.locator('.navbar-toggler').first();
+      if (await toggler.isVisible()) {
+        await toggler.click();
+        await page.waitForTimeout(300);
+      }
+    }
     await page.click('text=엔터뉴스', { force: true });
     await page.waitForTimeout(500);
   });

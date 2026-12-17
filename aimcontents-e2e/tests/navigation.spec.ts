@@ -8,37 +8,37 @@ const CORE_MENUS = [
     name: 'SNS랭킹',
     pathRegex: /\/(ranking)?$/,
     heading: 'SNS 팔로워 순위',
-    containerSelector: '#ranking-container, [data-section="ranking"], .ranking-table, table',
+    containerSelector: '#page-home, #ranking-container, [data-section="ranking"], .ranking-table, table',
   },
   {
     name: '컴백일정',
     pathRegex: /\/calendar|\/comeback/,
     heading: '컴백/데뷔 일정',
-    containerSelector: '#calendar-container, [data-section="calendar"], .calendar-grid, .calendar-view',
+    containerSelector: '#page-comeback, #calendar-container, [data-section="calendar"], .calendar-grid, .calendar-view',
   },
   {
     name: '엔터뉴스',
     pathRegex: /\/news/,
     heading: '실시간 엔터테인먼트 뉴스',
-    containerSelector: '#news-container, [data-section="news"], article, .news-item',
+    containerSelector: '#page-news, #newsContainer, #news-container, [data-section="news"], .news-item',
   },
   {
     name: '채용정보',
     pathRegex: /\/jobs/,
     heading: '엔터테인먼트 채용정보',
-    containerSelector: '#jobs-container, [data-section="jobs"], .job-card, .job-item',
+    containerSelector: '#page-jobs, #jobs-container, [data-section="jobs"], .job-card, .job-item',
   },
   {
     name: '중국트렌드',
     pathRegex: /\/douyin|\/china/,
     heading: '중국 도우인 인기 챌린지',
-    containerSelector: '#douyin-container, [data-section="douyin"], .trend-item',
+    containerSelector: '#page-douyin, #douyin-container, [data-section="douyin"], .trend-item',
   },
   {
     name: '링크모음',
     pathRegex: /\/links/,
     heading: 'K-POP 링크 모음',
-    containerSelector: '#links-container, [data-section="links"], .link-category',
+    containerSelector: '#page-links, #links-container, [data-section="links"], .link-category',
   },
 ];
 
