@@ -2,39 +2,6 @@
   "status": "success",
   "data": [
     {
-      "id": 1539,
-      "company": "타이탄콘텐츠",
-      "position": "타이탄콘텐츠 Production 부문 채용 (경력)",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 강남구 논현로150길 14 (논현동) 1층",
-      "deadline": "2026-12-16",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375443",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1567,
-      "company": "SM엔터테인먼트",
-      "position": "디지털 크리에이티브 인턴십 모집",
-      "category": "기타",
-      "career": "신입·경력",
-      "location": "서울 성동구 (SM사옥)",
-      "deadline": "2026-12-16",
-      "url": "https://recruit.smentertainment.com/ko/o/246999",
-      "source": "기타"
-    },
-    {
-      "id": 1568,
-      "company": "에스엠엔터테인먼트",
-      "position": "[SM Entertainment] 디지털 크리에이티브 인턴십 모집",
-      "category": "기타",
-      "career": "무관",
-      "location": "서울 성동구 왕십리로 83-21 (성수동1가, 아크로서울포레스트) 에스엠엔터테인먼트",
-      "deadline": "2026-12-16",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474280",
-      "source": "잡코리아"
-    },
-    {
       "id": 1382,
       "company": "하이브",
       "position": "버추얼 IP 콘텐츠 마케팅",
@@ -318,6 +285,17 @@
       "location": "서울 성동구",
       "deadline": "2026-12-24",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538540",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1553,
+      "company": "미스틱엔터테인먼트(MYSTIC ENTERTAINMENT Inc.)",
+      "position": "[미스틱엔터테인먼트] 비즈니스팀 팬마케팅 담당(1년 이상)",
+      "category": "마케팅",
+      "career": "무관",
+      "location": "서울 강남구 도산대로30길 41-4 (논현동)",
+      "deadline": "2026-12-26",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436746",
       "source": "잡코리아"
     },
     {
@@ -651,50 +629,6 @@
       "source": "잡코리아"
     },
     {
-      "id": 1223,
-      "company": "HYBE",
-      "position": "글로벌 travel 및 Workplace 지원",
-      "category": "해외사업",
-      "career": "경력 5년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/237197",
-      "source": "하이브"
-    },
-    {
-      "id": 1228,
-      "company": "어비스컴퍼니",
-      "position": "매니지먼트실: 아티스트 매니저",
-      "category": "매니지먼트",
-      "career": "경력",
-      "location": "서울 강남구",
-      "deadline": "상시채용",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50003884",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1231,
-      "company": "하이브",
-      "position": "글로벌 travel 및 Workplace 지원",
-      "category": "기타",
-      "career": "경력",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50002885",
-      "source": "잡코리아"
-    },
-    {
-      "id": 1232,
-      "company": "하이브",
-      "position": "사내카페 운영 지원",
-      "category": "기타",
-      "career": "무관",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50002816",
-      "source": "잡코리아"
-    },
-    {
       "id": 1234,
       "company": "HYBE",
       "position": "중국 사업 운영 지원(SNS 운영 및 마케팅)",
@@ -714,6 +648,17 @@
       "location": "서울 용산구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/237536",
+      "source": "하이브"
+    },
+    {
+      "id": 1241,
+      "company": "DRIMAGE",
+      "position": "캐릭터 애니메이터",
+      "category": "기타",
+      "career": "경력 5년 이상",
+      "location": "서울 강남구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/237879",
       "source": "하이브"
     },
     {
@@ -750,6 +695,39 @@
       "source": "잡코리아"
     },
     {
+      "id": 1257,
+      "company": "Weverse Company",
+      "position": "중국 마케팅 (인턴)*",
+      "category": "마케팅",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238394",
+      "source": "하이브"
+    },
+    {
+      "id": 1258,
+      "company": "Weverse Company",
+      "position": "중국 커머스 AMD (인턴)*",
+      "category": "해외사업",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238389",
+      "source": "하이브"
+    },
+    {
+      "id": 1259,
+      "company": "Weverse Company",
+      "position": "클라우드 네트워크 보안 엔지니어",
+      "category": "IT",
+      "career": "경력 7년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238344",
+      "source": "하이브"
+    },
+    {
       "id": 1260,
       "company": "Weverse Company",
       "position": "솔루션 운영",
@@ -758,6 +736,17 @@
       "location": "경기도 성남시",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/238339",
+      "source": "하이브"
+    },
+    {
+      "id": 1261,
+      "company": "Weverse Company",
+      "position": "FC사업 운영 지원*",
+      "category": "영업",
+      "career": "무관",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238320",
       "source": "하이브"
     },
     {
@@ -770,6 +759,50 @@
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/238318",
       "source": "하이브"
+    },
+    {
+      "id": 1263,
+      "company": "Weverse Company",
+      "position": "기업 커뮤니케이션 (인턴)*",
+      "category": "마케팅",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238317",
+      "source": "하이브"
+    },
+    {
+      "id": 1264,
+      "company": "Weverse Company",
+      "position": "멤버십 서비스 운영",
+      "category": "영업",
+      "career": "경력 3년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238315",
+      "source": "하이브"
+    },
+    {
+      "id": 1265,
+      "company": "Weverse Company",
+      "position": "광고운영 (Direct Sales Operation)",
+      "category": "영업",
+      "career": "경력 5년 이상",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238313",
+      "source": "하이브"
+    },
+    {
+      "id": 1266,
+      "company": "Blue Garage",
+      "position": "AI Artist / AI Content Creator",
+      "category": "IT",
+      "career": "무관",
+      "location": "서울 강동구",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/238367",
+      "source": "JYP엔터테인먼트"
     },
     {
       "id": 1272,
@@ -816,6 +849,28 @@
       "source": "하이브"
     },
     {
+      "id": 1287,
+      "company": "HYBE",
+      "position": "임원인사운영",
+      "category": "경영지원",
+      "career": "경력 3~5년",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238688",
+      "source": "하이브"
+    },
+    {
+      "id": 1288,
+      "company": "Weverse Company",
+      "position": "오프라인 커머스 기획/운영",
+      "category": "마케팅",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238647",
+      "source": "하이브"
+    },
+    {
       "id": 1289,
       "company": "HYBE JAPAN",
       "position": "Artist Management & Promotion(일본 현지채용)",
@@ -838,6 +893,28 @@
       "source": "하이브"
     },
     {
+      "id": 1294,
+      "company": "Blue Garage",
+      "position": "AI Artist / Music&Voice Production & Planning",
+      "category": "IT",
+      "career": "무관",
+      "location": "서울 강동구",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/238640",
+      "source": "JYP엔터테인먼트"
+    },
+    {
+      "id": 1299,
+      "company": "HYBE",
+      "position": "보안정책(물리보안)",
+      "category": "기타",
+      "career": "경력 1~7년",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238910",
+      "source": "하이브"
+    },
+    {
       "id": 1300,
       "company": "DRIMAGE-K스튜디오",
       "position": "게임 기획(밸런스)",
@@ -846,6 +923,17 @@
       "location": "서울 강남구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/239012",
+      "source": "하이브"
+    },
+    {
+      "id": 1301,
+      "company": "Weverse Company",
+      "position": "플랫폼 서비스 운영 (인턴)*",
+      "category": "IT",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/238385",
       "source": "하이브"
     },
     {
@@ -858,6 +946,17 @@
       "deadline": "상시채용",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50082523",
       "source": "잡코리아"
+    },
+    {
+      "id": 1305,
+      "company": "HYBE IPX",
+      "position": "라이선스 상품 개발(디자인 감수)",
+      "category": "디자인",
+      "career": "경력 3년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/239151",
+      "source": "하이브"
     },
     {
       "id": 1306,
@@ -891,6 +990,50 @@
       "deadline": "상시채용",
       "url": "https://recruit-apply.jype.com/o/239008",
       "source": "JYP엔터테인먼트"
+    },
+    {
+      "id": 1317,
+      "company": "HYBE INDIA",
+      "position": "Receptionist & Office Administrator",
+      "category": "기타",
+      "career": "경력 3년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/239588",
+      "source": "하이브"
+    },
+    {
+      "id": 1318,
+      "company": "JYP ENTERTAINMENT",
+      "position": "사업 개발 (경력)",
+      "category": "IT",
+      "career": "경력 3~7년",
+      "location": "서울 강동구",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/239608",
+      "source": "JYP엔터테인먼트"
+    },
+    {
+      "id": 1338,
+      "company": "HYBE",
+      "position": "사내의사*",
+      "category": "경영지원",
+      "career": "경력 2년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/240124",
+      "source": "하이브"
+    },
+    {
+      "id": 1339,
+      "company": "NEWEPICBASE",
+      "position": "스토리 IP 콘텐츠 마케팅",
+      "category": "마케팅",
+      "career": "경력 3년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/240098",
+      "source": "하이브"
     },
     {
       "id": 1340,
@@ -1014,6 +1157,28 @@
       "source": "잡코리아"
     },
     {
+      "id": 1368,
+      "company": "HYBE IPX",
+      "position": "응원봉 솔루션 서버 개발 PM",
+      "category": "IT",
+      "career": "경력 5년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/240481",
+      "source": "하이브"
+    },
+    {
+      "id": 1369,
+      "company": "Weverse Company",
+      "position": "물류 운영*",
+      "category": "기타",
+      "career": "무관",
+      "location": "경기도 성남시",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/240480",
+      "source": "하이브"
+    },
+    {
       "id": 1372,
       "company": "비웨이브 엔터테인먼트",
       "position": "로드매니저 담당자",
@@ -1067,6 +1232,17 @@
       "deadline": "상시채용",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50200320",
       "source": "잡코리아"
+    },
+    {
+      "id": 1392,
+      "company": "HYBE IPX",
+      "position": "캐릭터 가이드 개발",
+      "category": "IT",
+      "career": "경력 7년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/241164",
+      "source": "하이브"
     },
     {
       "id": 1397,
@@ -1333,6 +1509,17 @@
       "source": "하이브"
     },
     {
+      "id": 1436,
+      "company": "BIGHIT MUSIC",
+      "position": "영상콘텐츠편집 (TXT 담당)*",
+      "category": "영상",
+      "career": "무관",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/241668",
+      "source": "하이브"
+    },
+    {
       "id": 1445,
       "company": "더라이브레이블",
       "position": "[더라이브레이블]음반 제작 프로덕션 담당 경력직 채용",
@@ -1377,6 +1564,39 @@
       "source": "사람인"
     },
     {
+      "id": 1456,
+      "company": "JYP엔터테인먼트",
+      "position": "[JYP ENTERTAINMENT] 전략 투자 (경력)",
+      "category": "기타",
+      "career": "경력",
+      "location": "서울 강동구 (JYP Center)",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/229274",
+      "source": "기타"
+    },
+    {
+      "id": 1457,
+      "company": "JYP엔터테인먼트",
+      "position": "[JYP ENTERTAINMENT] 공연기획 (경력)",
+      "category": "영업",
+      "career": "경력",
+      "location": "서울 강동구 (JYP Center)",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/229259",
+      "source": "기타"
+    },
+    {
+      "id": 1458,
+      "company": "JYP엔터테인먼트",
+      "position": "[JYP ENTERTAINMENT] MD 기획 (경력)",
+      "category": "기타",
+      "career": "경력",
+      "location": "서울 강동구 (JYP Center)",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/229253",
+      "source": "기타"
+    },
+    {
       "id": 1459,
       "company": "JYP엔터테인먼트",
       "position": "[Blue Garage] IPX / 생산 MD",
@@ -1385,6 +1605,17 @@
       "location": "서울 강동구 (JYP Center)",
       "deadline": "상시채용",
       "url": "https://recruit-apply.jype.com/o/236048",
+      "source": "기타"
+    },
+    {
+      "id": 1463,
+      "company": "JYP엔터테인먼트",
+      "position": "[JYP ENTERTAINMENT] IT 보안 (경력)",
+      "category": "IT",
+      "career": "경력",
+      "location": "서울 강동구 (JYP Center)",
+      "deadline": "상시채용",
+      "url": "https://recruit-apply.jype.com/o/241967",
       "source": "기타"
     },
     {
@@ -1421,6 +1652,17 @@
       "source": "사람인"
     },
     {
+      "id": 1478,
+      "company": "DRIMAGE-KORE스튜디오",
+      "position": "게임기획",
+      "category": "기타",
+      "career": "경력 3년 이상",
+      "location": "서울 강남구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/242436",
+      "source": "하이브"
+    },
+    {
       "id": 1482,
       "company": "리스트 정렬 순서 선택",
       "position": "전체 68건",
@@ -1443,6 +1685,17 @@
       "source": "하이브"
     },
     {
+      "id": 1488,
+      "company": "PLEDIS Entertainment",
+      "position": "아티스트 제작팀장 (SVT 담당)",
+      "category": "기타",
+      "career": "경력 10년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/242862",
+      "source": "하이브"
+    },
+    {
       "id": 1495,
       "company": "HYBE HBS",
       "position": "어카운트 매니저",
@@ -1451,6 +1704,28 @@
       "location": "서울 용산구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/243032",
+      "source": "하이브"
+    },
+    {
+      "id": 1496,
+      "company": "ADOR",
+      "position": "레이블 사업PM",
+      "category": "영업",
+      "career": "경력 5년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/242713",
+      "source": "하이브"
+    },
+    {
+      "id": 1497,
+      "company": "BIGHIT MUSIC",
+      "position": "글로벌 아티스트 전략 (BTS 담당)",
+      "category": "마케팅",
+      "career": "경력 2년 이상",
+      "location": "서울 용산구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/227763",
       "source": "하이브"
     },
     {
@@ -1605,6 +1880,17 @@
       "location": "서울 용산구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/243733",
+      "source": "하이브"
+    },
+    {
+      "id": 1518,
+      "company": "DRIMAGE",
+      "position": "MMORPG 게임 커뮤니티 매니저*",
+      "category": "마케팅",
+      "career": "무관",
+      "location": "서울 강남구",
+      "deadline": "상시채용",
+      "url": "https://careers.hybecorp.com/ko/o/244113",
       "source": "하이브"
     },
     {
@@ -1995,5 +2281,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-16T09:33:20.655585"
+  "updatedAt": "2026-12-17T09:01:55.240134"
 }
