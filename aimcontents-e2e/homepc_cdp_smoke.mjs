@@ -6,8 +6,9 @@
  * - Closes ONLY its own tab (Target.closeTarget), never Browser.close
  * - Writes C:\temp\homepc_cdp_report.json and updates Secret Gist
  */
-const fs = require('fs');
-const { execFileSync } = require('child_process');
+import fs from 'fs';
+import path from 'path';
+import { execFileSync } from 'child_process';
 
 const GIST_ID = process.env.CDP_GIST_ID || 'f335843dc3e40b9802b7ece5934f6064';
 const REPORT_PATH = process.env.CDP_REPORT_PATH || 'C:\\temp\\homepc_cdp_report.json';
@@ -133,7 +134,7 @@ async function main() {
     if (ws && ws.readyState === 1) ws.close();
   }
 
-  fs.mkdirSync(require('path').dirname(REPORT_PATH), { recursive: true });
+  fs.mkdirSync(path.dirname(REPORT_PATH), { recursive: true });
   fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2), 'utf-8');
   console.log(report.summary);
 
