@@ -140,7 +140,10 @@ async function main() {
 
   if (GIST_ID) {
     try {
-      execFileSync('gh', ['gist', 'edit', GIST_ID, REPORT_PATH], { stdio: 'inherit' });
+      const ghEnv = { ...process.env };
+      delete ghEnv.GITHUB_TOKEN;
+      delete ghEnv.GH_TOKEN;
+      execFileSync('gh', ['gist', 'edit', GIST_ID, REPORT_PATH], { stdio: 'inherit', env: ghEnv });
       console.log(`[OK] Updated Secret Gist ${GIST_ID}`);
     } catch (e) {
       console.error(`[WARN] Gist update failed: ${e.message}`);
