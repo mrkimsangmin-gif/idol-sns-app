@@ -7758,6 +7758,7 @@ async function handleSmartSearch(query, options) {
 
     query = normalizedQuery;
 
+    if (intent) {
         // 채팅 레이아웃 초기화: 사용자 말풍선(우측) + AI 로딩 영역(좌측)
         var aiBody = initChatLayout(container, query);
 

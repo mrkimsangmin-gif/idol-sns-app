@@ -40,6 +40,7 @@ test.describe('채용정보 섹션', () => {
       '디자인',
       'IT',
       '영업',
+      '경영지원',
       '해외사업',
       '기타'
     ];
@@ -52,7 +53,7 @@ test.describe('채용정보 섹션', () => {
   });
 
   // 각 카테고리 필터 클릭 테스트
-  const categories = ['전체', '마케팅', '영상', '신인개발', '매니지먼트', '프로듀싱', '디자인', 'IT', '영업', '해외사업', '기타'];
+  const categories = ['전체', '마케팅', '영상', '신인개발', '매니지먼트', '프로듀싱', '디자인', 'IT', '영업', '경영지원', '해외사업', '기타'];
   
   for (const category of categories) {
     test(`${category} 필터 클릭이 동작해야 함`, async ({ page }) => {
@@ -76,12 +77,12 @@ test.describe('채용정보 섹션', () => {
   test('로딩 상태가 표시되거나 데이터가 로드되어야 함', async ({ page }) => {
     // 로딩 중이거나 데이터가 있어야 함
     const loadingOrData = page.locator('text=채용정보를 불러오는 중, text=Loading');
-    const jobItems = page.locator('[class*="job"], [class*="recruit"], [class*="hire"]');
+    const jobItems = page.locator('#jobsList .card, #jobsContainer .card, [class*="job"], [class*="recruit"], [class*="hire"]');
     
     // 둘 중 하나라도 있으면 통과
     const isLoading = await loadingOrData.first().isVisible().catch(() => false);
     const hasData = await jobItems.first().isVisible().catch(() => false);
     
-    expect(isLoading || hasData || true).toBeTruthy(); // 최소한 섹션이 렌더링됨
+    expect(isLoading || hasData).toBeTruthy();
   });
 });
