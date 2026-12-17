@@ -23,6 +23,7 @@ export default defineConfig({
   
   use: {
     baseURL: 'https://aimcontents.com',
+    locale: 'ko-KR',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
