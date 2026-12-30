@@ -266,6 +266,28 @@
       "source": "사람인"
     },
     {
+      "id": 1644,
+      "company": "YG엔터테인먼트",
+      "position": "[12월 수시채용] 자금팀 / 자금 관리 및 미회수채권 관리 담당자 (신입)",
+      "category": "기타",
+      "career": "신입",
+      "location": "서울 마포구",
+      "deadline": "2027-01-11",
+      "url": "https://yg-entertainment.recruiter.co.kr/career/jobs/138696",
+      "source": "기타"
+    },
+    {
+      "id": 1646,
+      "company": "CJ ENM",
+      "position": "국내변호사 경력채용",
+      "category": "경영지원",
+      "career": "무관",
+      "location": "서울 마포구 상암산로 66 (상암동, CJENMCENTER)",
+      "deadline": "2027-01-11",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50609569",
+      "source": "잡코리아"
+    },
+    {
       "id": 1611,
       "company": "온원엔터테인먼트",
       "position": "주말포함 주3일 헤어&메이크업 보조",
@@ -406,6 +428,17 @@
       "location": "서울 용산구 한강대로 42 (한강로3가, 용산트레이드센터)",
       "deadline": "2027-01-29",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50465896",
+      "source": "잡코리아"
+    },
+    {
+      "id": 1645,
+      "company": "블리츠웨이뮤직",
+      "position": "[블리츠웨이엔터테인먼트] (주)블리츠웨이뮤직 영상콘텐츠 담당자 채용",
+      "category": "영상",
+      "career": "무관",
+      "location": "서울 강남구 논현로131길 35 (논현동) 2층",
+      "deadline": "2027-01-29",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50614100",
       "source": "잡코리아"
     },
     {
@@ -1113,17 +1146,6 @@
       "source": "하이브"
     },
     {
-      "id": 1502,
-      "company": "HYBE IPX",
-      "position": "CS 담당자",
-      "category": "영업",
-      "career": "경력 5년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/243317",
-      "source": "하이브"
-    },
-    {
       "id": 1503,
       "company": "HYBE HBS",
       "position": "사업운영파트 사업기획·관리 (파트장)",
@@ -1132,17 +1154,6 @@
       "location": "서울 용산구",
       "deadline": "상시채용",
       "url": "https://careers.hybecorp.com/ko/o/243292",
-      "source": "하이브"
-    },
-    {
-      "id": 1504,
-      "company": "HYBE",
-      "position": "해외법무팀장(사내변호사)",
-      "category": "경영지원",
-      "career": "경력 10년 이상",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/243246",
       "source": "하이브"
     },
     {
@@ -1201,17 +1212,6 @@
       "source": "하이브"
     },
     {
-      "id": 1519,
-      "company": "NEWEPICBASE",
-      "position": "스토리 캐릭터 아트*",
-      "category": "디자인",
-      "career": "무관",
-      "location": "서울 용산구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/244110",
-      "source": "하이브"
-    },
-    {
       "id": 1520,
       "company": "Blue Garage",
       "position": "IT 운영·내부통제(ITGC) 담당자",
@@ -1221,17 +1221,6 @@
       "deadline": "상시채용",
       "url": "https://recruit-apply.jype.com/o/243980",
       "source": "JYP엔터테인먼트"
-    },
-    {
-      "id": 1530,
-      "company": "DRIMAGE",
-      "position": "글로벌 PR 담당 (Lead급)",
-      "category": "마케팅",
-      "career": "경력 5년 이상",
-      "location": "서울 강남구",
-      "deadline": "상시채용",
-      "url": "https://careers.hybecorp.com/ko/o/244590",
-      "source": "하이브"
     },
     {
       "id": 1534,
@@ -1698,5 +1687,5 @@
     "해외사업",
     "기타"
   ],
-  "updatedAt": "2026-12-29T09:35:31.493554"
+  "updatedAt": "2026-12-30T09:35:37.952307"
 }
