@@ -1827,6 +1827,16 @@
       "source": "Verified News Partner"
     },
     {
+      "id": "comeback_art-97b429_20270104",
+      "date": "2027-01-04",
+      "title": "아이유 (Comeback)",
+      "slug": "art-97b429",
+      "description": "아이유, 6년 만에 지상파 음악방송 출격...1월 4일 정규 6집 컴백 (기사: https://www.mhns.co.kr/news/articleView.html?idxno=774130)",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=774130",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
       "id": "debut_art-525782_20270111",
       "date": "2027-01-11",
       "title": "오브더블루 (Debut)",
@@ -1917,12 +1927,62 @@
       "source": "Verified News Partner"
     },
     {
+      "id": "comeback_art-6df7b0_20270118",
+      "date": "2027-01-18",
+      "title": "제베원 (Comeback)",
+      "slug": "art-6df7b0",
+      "description": "제베원, 내년 1월 18일 미니 7집 ‘파인 컨트롤’ 발매… 완전체 컴백 예... (기사: https://www.viva100.com/article/20261221500489)",
+      "url": "https://www.viva100.com/article/20261221500489",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
       "id": "debut_art-3386e6_20270121",
       "date": "2027-01-21",
       "title": "더보이즈 에릭 (Debut)",
       "slug": "art-3386e6",
       "description": "더보이즈 에릭, 1월 21일 솔로 데뷔 (기사: https://www.bntnews.co.kr/article/view/bnt202612300054)",
       "url": "https://www.bntnews.co.kr/article/view/bnt202612300054",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
+      "id": "comeback_art-2afe08_20271120",
+      "date": "2027-11-20",
+      "title": "더보이즈 (Comeback)",
+      "slug": "art-2afe08",
+      "description": "더보이즈 11월 20일 컴백 [공식] (기사: https://sports.donga.com/article/all/20231025/121848806/1)",
+      "url": "https://sports.donga.com/article/all/20231025/121848806/1",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
+      "id": "debut_art-7c9087_20280111",
+      "date": "2028-01-11",
+      "title": "익스틴스 (Debut)",
+      "slug": "art-7c9087",
+      "description": "SM 신인 익스틴스, 데뷔곡 ‘Bungee’ 1월 11일 발매 (기사: https://www.tvreport.co.kr/2309438)",
+      "url": "https://www.tvreport.co.kr/2309438",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
+      "id": "comeback_art-d10356_20280112",
+      "date": "2028-01-12",
+      "title": "윤산하 (Comeback)",
+      "slug": "art-d10356",
+      "description": "윤산하, 비 '안녕이란 말 대신' 리메이크…내년 1월 컴백 (기사: https://www.mediapen.com/news/view/1147659)",
+      "url": "https://www.mediapen.com/news/view/1147659",
+      "category": "comeback_debut",
+      "source": "Verified News Partner"
+    },
+    {
+      "id": "comeback_art-6df7b0_20280118",
+      "date": "2028-01-18",
+      "title": "제베원 (Comeback)",
+      "slug": "art-6df7b0",
+      "description": "제베원, 내년 1월 18일 미니 7집 ‘파인 컨트롤’ 발매… 완전체 컴백 예... (기사: https://www.viva100.com/article/20261221500489)",
+      "url": "https://www.viva100.com/article/20261221500489",
       "category": "comeback_debut",
       "source": "Verified News Partner"
     }
