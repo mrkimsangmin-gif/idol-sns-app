@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T07:40:57.000Z",
+  "generated": "2027-01-02T05:54:36.000Z",
   "version": 2,
   "combinations": {
     "여자_웨이보": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -39,10 +39,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 5753245
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 2069504
+        },
+        {
+          "name": "우주소녀",
+          "group": "WJSN",
+          "date": "2026-12",
+          "count": 1960552
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 1491430
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 1459208
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 927909
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 840560
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 662000
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 638877
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 552838
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 543509
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 419168
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 389903
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 332368
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 327604
+        },
+        {
+          "name": "유니스",
+          "group": "UNIS",
+          "date": "2026-12",
+          "count": 269289
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 260316
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 246656
+        },
+        {
+          "name": "하이키",
+          "group": "H1-KEY",
+          "date": "2026-12",
+          "count": 235730
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 226758
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 226419
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 222884
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 220318
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 208190
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 149942
+        },
+        {
+          "name": "아르테미스",
+          "group": "ARTMS",
+          "date": "2026-12",
+          "count": 128238
+        },
+        {
+          "name": "베이비돈크라이",
+          "group": "Baby DONT Cry",
+          "date": "2026-12",
+          "count": 113984
+        },
+        {
+          "name": "이프아이",
+          "group": "ifeye",
+          "date": "2026-12",
+          "count": 101463
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 78337
+        },
+        {
+          "name": "에이디야",
+          "group": "ADYA",
+          "date": "2026-12",
+          "count": 76956
+        },
         {
           "name": "블랙핑크",
           "group": "BLACKPINK",
@@ -222,193 +403,13 @@
           "group": "ADYA",
           "date": "2026-11",
           "count": 77035
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 5767515
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 2052988
-        },
-        {
-          "name": "우주소녀",
-          "group": "WJSN",
-          "date": "2026-10",
-          "count": 1961601
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 1487448
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 1451801
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 927347
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 832085
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 662482
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 634549
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 550461
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 535827
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 401089
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 378086
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 331155
-        },
-        {
-          "name": "유니스",
-          "group": "UNIS",
-          "date": "2026-10",
-          "count": 269913
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 254128
-        },
-        {
-          "name": "하이키",
-          "group": "H1-KEY",
-          "date": "2026-10",
-          "count": 236249
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 227167
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 226541
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 223320
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 220744
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 208562
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 149759
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 147919
-        },
-        {
-          "name": "아르테미스",
-          "group": "ARTMS",
-          "date": "2026-10",
-          "count": 128381
-        },
-        {
-          "name": "에이투오 라이트",
-          "group": "A2O LITE",
-          "date": "2026-10",
-          "count": 115289
-        },
-        {
-          "name": "베이비돈크라이",
-          "group": "Baby DONT Cry",
-          "date": "2026-10",
-          "count": 113652
-        },
-        {
-          "name": "이프아이",
-          "group": "ifeye",
-          "date": "2026-10",
-          "count": 101312
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 78320
-        },
-        {
-          "name": "에이디야",
-          "group": "ADYA",
-          "date": "2026-10",
-          "count": 77099
         }
       ]
     },
     "여자_차오화": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -442,10 +443,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 2147000
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 1523000
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 1180000
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 616000
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 565000
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 487000
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 485000
+        },
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 466000
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 367000
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 296000
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 284000
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 261000
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 199000
+        },
+        {
+          "name": "우주소녀",
+          "group": "WJSN",
+          "date": "2026-12",
+          "count": 153000
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 120000
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 104000
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 76000
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 63000
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 62000
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 57000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 55000
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 49000
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 48000
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 45000
+        },
+        {
+          "name": "오마이걸",
+          "group": "OH MY GIRL",
+          "date": "2026-12",
+          "count": 35000
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 32000
+        },
+        {
+          "name": "하이키",
+          "group": "H1-KEY",
+          "date": "2026-12",
+          "count": 30000
+        },
+        {
+          "name": "이즈나",
+          "group": "izna",
+          "date": "2026-12",
+          "count": 25000
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 25000
+        },
+        {
+          "name": "언차일드",
+          "group": "UNCHILD",
+          "date": "2026-12",
+          "count": 24000
+        },
         {
           "name": "블랙핑크",
           "group": "BLACKPINK",
@@ -625,193 +807,13 @@
           "group": "UNCHILD",
           "date": "2026-11",
           "count": 23000
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 2149000
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 1512000
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 1177000
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 617000
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 559000
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 487000
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 476000
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 466000
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 366000
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 294000
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 284000
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 254000
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 184000
-        },
-        {
-          "name": "우주소녀",
-          "group": "WJSN",
-          "date": "2026-10",
-          "count": 153000
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 118000
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 104000
-        },
-        {
-          "name": "에이투오 라이트",
-          "group": "A2O LITE",
-          "date": "2026-10",
-          "count": 67000
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 63000
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 58000
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 57000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 55000
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 49000
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 48000
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 41000
-        },
-        {
-          "name": "오마이걸",
-          "group": "OH MY GIRL",
-          "date": "2026-10",
-          "count": 35000
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 32000
-        },
-        {
-          "name": "하이키",
-          "group": "H1-KEY",
-          "date": "2026-10",
-          "count": 30000
-        },
-        {
-          "name": "이즈나",
-          "group": "izna",
-          "date": "2026-10",
-          "count": 25000
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 24000
-        },
-        {
-          "name": "언차일드",
-          "group": "UNCHILD",
-          "date": "2026-10",
-          "count": 22000
         }
       ]
     },
     "여자_빌리빌리": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -845,10 +847,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 2151174
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 2134101
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 1031021
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 903494
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 812870
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 735895
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 682483
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 680714
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 620722
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 492923
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 331363
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 272153
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 254516
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 252970
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 179516
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 168503
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 158480
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 156035
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 147260
+        },
+        {
+          "name": "하이키",
+          "group": "H1-KEY",
+          "date": "2026-12",
+          "count": 115591
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 75071
+        },
+        {
+          "name": "우아",
+          "group": "WOOAH",
+          "date": "2026-12",
+          "count": 64103
+        },
+        {
+          "name": "언차일드",
+          "group": "UNCHILD",
+          "date": "2026-12",
+          "count": 61709
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 61179
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 60778
+        },
+        {
+          "name": "큐더블유이알",
+          "group": "QWER",
+          "date": "2026-12",
+          "count": 53008
+        },
+        {
+          "name": "아트비트",
+          "group": "ARTBEAT v",
+          "date": "2026-12",
+          "count": 44549
+        },
+        {
+          "name": "아르테미스",
+          "group": "ARTMS",
+          "date": "2026-12",
+          "count": 27035
+        },
+        {
+          "name": "베이비돈크라이",
+          "group": "Baby DONT Cry",
+          "date": "2026-12",
+          "count": 26809
+        },
+        {
+          "name": "블랙스완",
+          "group": "BLACKSWAN",
+          "date": "2026-12",
+          "count": 25718
+        },
         {
           "name": "아이들",
           "group": "i-dle",
@@ -1028,193 +1211,13 @@
           "group": "Baby DONT Cry",
           "date": "2026-11",
           "count": 24940
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 2141321
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 2096838
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 1018899
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 897598
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 800650
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 729411
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 671503
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 655479
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 618871
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 460202
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 306840
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 271318
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 249256
-        },
-        {
-          "name": "에이투오 라이트",
-          "group": "A2O LITE",
-          "date": "2026-10",
-          "count": 186544
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 168617
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 167850
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 154479
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 146030
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 145378
-        },
-        {
-          "name": "하이키",
-          "group": "H1-KEY",
-          "date": "2026-10",
-          "count": 115995
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 69235
-        },
-        {
-          "name": "우아",
-          "group": "WOOAH",
-          "date": "2026-10",
-          "count": 64386
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 60958
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 60815
-        },
-        {
-          "name": "언차일드",
-          "group": "UNCHILD",
-          "date": "2026-10",
-          "count": 52938
-        },
-        {
-          "name": "큐더블유이알",
-          "group": "QWER",
-          "date": "2026-10",
-          "count": 52870
-        },
-        {
-          "name": "아트비트",
-          "group": "ARTBEAT v",
-          "date": "2026-10",
-          "count": 44536
-        },
-        {
-          "name": "아르테미스",
-          "group": "ARTMS",
-          "date": "2026-10",
-          "count": 26560
-        },
-        {
-          "name": "블랙스완",
-          "group": "BLACKSWAN",
-          "date": "2026-10",
-          "count": 25794
-        },
-        {
-          "name": "베이비돈크라이",
-          "group": "Baby DONT Cry",
-          "date": "2026-10",
-          "count": 22805
         }
       ]
     },
     "여자_QQ뮤직": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -1248,10 +1251,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 8520000
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 2931000
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 2859000
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 1918000
+        },
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 1646000
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 1449000
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 1336000
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 1173000
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 1084000
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 872000
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 820000
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 583000
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 381000
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 263000
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 240000
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 229000
+        },
+        {
+          "name": "우주소녀",
+          "group": "WJSN",
+          "date": "2026-12",
+          "count": 228000
+        },
+        {
+          "name": "오마이걸",
+          "group": "OH MY GIRL",
+          "date": "2026-12",
+          "count": 193000
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 191000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 169000
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 156000
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 140000
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 128000
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 125000
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 119000
+        },
+        {
+          "name": "피프티피프티",
+          "group": "FIFTY FIFTY",
+          "date": "2026-12",
+          "count": 119000
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 106000
+        },
+        {
+          "name": "퍼플키스",
+          "group": "PURPLE KISS",
+          "date": "2026-12",
+          "count": 77000
+        },
+        {
+          "name": "하이키",
+          "group": "H1-KEY",
+          "date": "2026-12",
+          "count": 61000
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 53000
+        },
         {
           "name": "블랙핑크",
           "group": "BLACKPINK",
@@ -1431,193 +1615,13 @@
           "group": "VIVIZ",
           "date": "2026-11",
           "count": 44000
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 8515000
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 2923000
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 2830000
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 1887000
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 1639000
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 1446000
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 1313000
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 1171000
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 1070000
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 842000
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 813000
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 574000
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 352000
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 260000
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 240000
-        },
-        {
-          "name": "우주소녀",
-          "group": "WJSN",
-          "date": "2026-10",
-          "count": 228000
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 226000
-        },
-        {
-          "name": "오마이걸",
-          "group": "OH MY GIRL",
-          "date": "2026-10",
-          "count": 193000
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 191000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 168000
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 144000
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 127000
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 125000
-        },
-        {
-          "name": "피프티피프티",
-          "group": "FIFTY FIFTY",
-          "date": "2026-10",
-          "count": 118000
-        },
-        {
-          "name": "에이투오 라이트",
-          "group": "A2O LITE",
-          "date": "2026-10",
-          "count": 113000
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 105000
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 104000
-        },
-        {
-          "name": "퍼플키스",
-          "group": "PURPLE KISS",
-          "date": "2026-10",
-          "count": 77000
-        },
-        {
-          "name": "하이키",
-          "group": "H1-KEY",
-          "date": "2026-10",
-          "count": 61000
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 48000
         }
       ]
     },
     "여자_X(트위터)": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -1651,10 +1655,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 12804805
+        },
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 11658267
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 6528290
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 6216583
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 5300342
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 2340152
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 2315771
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 2000479
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 1959922
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 1260754
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 1044569
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 1022309
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 721205
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 542627
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 505718
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 467604
+        },
+        {
+          "name": "우주소녀",
+          "group": "WJSN",
+          "date": "2026-12",
+          "count": 358742
+        },
+        {
+          "name": "오마이걸",
+          "group": "OH MY GIRL",
+          "date": "2026-12",
+          "count": 344732
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 342658
+        },
+        {
+          "name": "빌리",
+          "group": "Billlie",
+          "date": "2026-12",
+          "count": 312187
+        },
+        {
+          "name": "위클리",
+          "group": "Weeekly",
+          "date": "2026-12",
+          "count": 257621
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 253874
+        },
+        {
+          "name": "비비지",
+          "group": "VIVIZ",
+          "date": "2026-12",
+          "count": 241073
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 235083
+        },
+        {
+          "name": "시크릿넘버",
+          "group": "SECRET NUMBER",
+          "date": "2026-12",
+          "count": 213590
+        },
+        {
+          "name": "이즈나",
+          "group": "izna",
+          "date": "2026-12",
+          "count": 201464
+        },
+        {
+          "name": "아르테미스",
+          "group": "ARTMS",
+          "date": "2026-12",
+          "count": 195832
+        },
+        {
+          "name": "퍼플키스",
+          "group": "PURPLE KISS",
+          "date": "2026-12",
+          "count": 175581
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 170236
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 158449
+        },
         {
           "name": "트와이스",
           "group": "TWICE",
@@ -1834,193 +2019,13 @@
           "group": "WOOAH",
           "date": "2026-11",
           "count": 127170
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 12846304
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 11692200
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 6557678
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 6240704
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 5305142
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 2343082
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 2322490
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 2004870
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 1961595
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 1259852
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 1047848
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 1007337
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 723655
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 508347
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 506930
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 469451
-        },
-        {
-          "name": "우주소녀",
-          "group": "WJSN",
-          "date": "2026-10",
-          "count": 359995
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 320013
-        },
-        {
-          "name": "빌리",
-          "group": "Billlie",
-          "date": "2026-10",
-          "count": 313111
-        },
-        {
-          "name": "위클리",
-          "group": "Weeekly",
-          "date": "2026-10",
-          "count": 258745
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 253695
-        },
-        {
-          "name": "비비지",
-          "group": "VIVIZ",
-          "date": "2026-10",
-          "count": 239274
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 232517
-        },
-        {
-          "name": "시크릿넘버",
-          "group": "SECRET NUMBER",
-          "date": "2026-10",
-          "count": 214515
-        },
-        {
-          "name": "이즈나",
-          "group": "izna",
-          "date": "2026-10",
-          "count": 199299
-        },
-        {
-          "name": "아르테미스",
-          "group": "ARTMS",
-          "date": "2026-10",
-          "count": 195853
-        },
-        {
-          "name": "퍼플키스",
-          "group": "PURPLE KISS",
-          "date": "2026-10",
-          "count": 176631
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 166774
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 152510
-        },
-        {
-          "name": "우아",
-          "group": "WOOAH",
-          "date": "2026-10",
-          "count": 127404
         }
       ]
     },
     "여자_유튜브": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -2054,10 +2059,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 102000000
+        },
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 19600000
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 13900000
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 10100000
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 9920000
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 9210000
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 9120000
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 8780000
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 8560000
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 5630000
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 5530000
+        },
+        {
+          "name": "아트비트",
+          "group": "ARTBEAT v",
+          "date": "2026-12",
+          "count": 5090000
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 4880000
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 4870000
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 2990000
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 2530000
+        },
+        {
+          "name": "피프티피프티",
+          "group": "FIFTY FIFTY",
+          "date": "2026-12",
+          "count": 2280000
+        },
+        {
+          "name": "이즈나",
+          "group": "izna",
+          "date": "2026-12",
+          "count": 2240000
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 2170000
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 1860000
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 1790000
+        },
+        {
+          "name": "드림캐쳐",
+          "group": "Dreamcatcher",
+          "date": "2026-12",
+          "count": 1780000
+        },
+        {
+          "name": "시크릿넘버",
+          "group": "SECRET NUMBER",
+          "date": "2026-12",
+          "count": 1590000
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 1510000
+        },
+        {
+          "name": "앳하트",
+          "group": "AtHeart",
+          "date": "2026-12",
+          "count": 1490000
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 1470000
+        },
+        {
+          "name": "큐더블유이알",
+          "group": "QWER",
+          "date": "2026-12",
+          "count": 1350000
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 1280000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 1270000
+        },
+        {
+          "name": "아르테미스",
+          "group": "ARTMS",
+          "date": "2026-12",
+          "count": 1090000
+        },
         {
           "name": "블랙핑크",
           "group": "BLACKPINK",
@@ -2237,193 +2423,13 @@
           "group": "ARTMS",
           "date": "2026-11",
           "count": 1080000
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 102000000
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 19500000
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 13500000
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 10000000
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 9900000
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 9010000
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 8970000
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 8720000
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 7440000
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 5620000
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 5350000
-        },
-        {
-          "name": "아트비트",
-          "group": "ARTBEAT v",
-          "date": "2026-10",
-          "count": 5070000
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 4830000
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 4380000
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 2970000
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 2530000
-        },
-        {
-          "name": "피프티피프티",
-          "group": "FIFTY FIFTY",
-          "date": "2026-10",
-          "count": 2270000
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 2160000
-        },
-        {
-          "name": "이즈나",
-          "group": "izna",
-          "date": "2026-10",
-          "count": 2070000
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 1860000
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 1780000
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 1690000
-        },
-        {
-          "name": "시크릿넘버",
-          "group": "SECRET NUMBER",
-          "date": "2026-10",
-          "count": 1590000
-        },
-        {
-          "name": "앳하트",
-          "group": "AtHeart",
-          "date": "2026-10",
-          "count": 1490000
-        },
-        {
-          "name": "큐더블유이알",
-          "group": "QWER",
-          "date": "2026-10",
-          "count": 1350000
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 1350000
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 1280000
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 1250000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 1220000
-        },
-        {
-          "name": "아르테미스",
-          "group": "ARTMS",
-          "date": "2026-10",
-          "count": 1080000
         }
       ]
     },
     "여자_스포티파이": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -2457,10 +2463,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 22051371
+        },
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 18259147
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 17657697
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 14433309
+        },
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 14399400
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 11496650
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 8104816
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 7846841
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 7471136
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 7233736
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 6442388
+        },
+        {
+          "name": "피프티피프티",
+          "group": "FIFTY FIFTY",
+          "date": "2026-12",
+          "count": 6251925
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 5927233
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 4026821
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 3945277
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 3786087
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 3753272
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 3404695
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 2556757
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 2255175
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 2133824
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 1745542
+        },
+        {
+          "name": "이즈나",
+          "group": "izna",
+          "date": "2026-12",
+          "count": 1739906
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 1220184
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 1071829
+        },
+        {
+          "name": "비비지",
+          "group": "VIVIZ",
+          "date": "2026-12",
+          "count": 687765
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 678192
+        },
+        {
+          "name": "언차일드",
+          "group": "UNCHILD",
+          "date": "2026-12",
+          "count": 673656
+        },
+        {
+          "name": "오마이걸",
+          "group": "OH MY GIRL",
+          "date": "2026-12",
+          "count": 666563
+        },
+        {
+          "name": "위클리",
+          "group": "Weeekly",
+          "date": "2026-12",
+          "count": 594212
+        },
         {
           "name": "아일릿",
           "group": "ILLIT",
@@ -2640,193 +2827,13 @@
           "group": "Dreamcatcher",
           "date": "2026-11",
           "count": 591586
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 19769900
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 18500923
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 18381435
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 14761004
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 13709386
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 10513254
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 8526540
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 8063269
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 7330820
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 6610854
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 6490731
-        },
-        {
-          "name": "피프티피프티",
-          "group": "FIFTY FIFTY",
-          "date": "2026-10",
-          "count": 5895780
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 5241155
-        },
-        {
-          "name": "에이투오 라이트",
-          "group": "A2O LITE",
-          "date": "2026-10",
-          "count": 4583042
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 4044521
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 3821553
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 3725654
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 3633381
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 3548941
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 2427236
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 2324591
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 1843348
-        },
-        {
-          "name": "이즈나",
-          "group": "izna",
-          "date": "2026-10",
-          "count": 1514238
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 1220990
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 1022785
-        },
-        {
-          "name": "비비지",
-          "group": "VIVIZ",
-          "date": "2026-10",
-          "count": 703462
-        },
-        {
-          "name": "오마이걸",
-          "group": "OH MY GIRL",
-          "date": "2026-10",
-          "count": 696632
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 689329
-        },
-        {
-          "name": "드림캐쳐",
-          "group": "Dreamcatcher",
-          "date": "2026-10",
-          "count": 602153
-        },
-        {
-          "name": "위클리",
-          "group": "Weeekly",
-          "date": "2026-10",
-          "count": 521354
         }
       ]
     },
     "여자_인스타그램": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2026-02",
           "2026-03",
@@ -2837,10 +2844,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "블랙핑크",
+          "group": "BLACKPINK",
+          "date": "2026-12",
+          "count": 57290000
+        },
+        {
+          "name": "트와이스",
+          "group": "TWICE",
+          "date": "2026-12",
+          "count": 29850000
+        },
+        {
+          "name": "있지",
+          "group": "ITZY",
+          "date": "2026-12",
+          "count": 19120000
+        },
+        {
+          "name": "에스파",
+          "group": "aespa",
+          "date": "2026-12",
+          "count": 17140000
+        },
+        {
+          "name": "아이들",
+          "group": "i-dle",
+          "date": "2026-12",
+          "count": 13030000
+        },
+        {
+          "name": "뉴진스",
+          "group": "NewJeans",
+          "date": "2026-12",
+          "count": 12820000
+        },
+        {
+          "name": "레드벨벳",
+          "group": "Red Velvet",
+          "date": "2026-12",
+          "count": 11450000
+        },
+        {
+          "name": "르세라핌",
+          "group": "LE SSERAFIM",
+          "date": "2026-12",
+          "count": 11270000
+        },
+        {
+          "name": "베이비몬스터",
+          "group": "BABYMONSTER",
+          "date": "2026-12",
+          "count": 10720000
+        },
+        {
+          "name": "아일릿",
+          "group": "ILLIT",
+          "date": "2026-12",
+          "count": 9230000
+        },
+        {
+          "name": "아이브",
+          "group": "IVE",
+          "date": "2026-12",
+          "count": 7123000
+        },
+        {
+          "name": "하츠투하츠",
+          "group": "Hearts2Hearts",
+          "date": "2026-12",
+          "count": 6397000
+        },
+        {
+          "name": "엔믹스",
+          "group": "NMIXX",
+          "date": "2026-12",
+          "count": 6195000
+        },
+        {
+          "name": "케플러",
+          "group": "Kep1er",
+          "date": "2026-12",
+          "count": 3457000
+        },
+        {
+          "name": "미야오",
+          "group": "MEOVV",
+          "date": "2026-12",
+          "count": 3402000
+        },
+        {
+          "name": "키스오브라이프",
+          "group": "KISS OF LIFE",
+          "date": "2026-12",
+          "count": 2962000
+        },
+        {
+          "name": "이즈나",
+          "group": "izna",
+          "date": "2026-12",
+          "count": 2119000
+        },
+        {
+          "name": "유니스",
+          "group": "UNIS",
+          "date": "2026-12",
+          "count": 2079000
+        },
+        {
+          "name": "스테이씨",
+          "group": "STAYC",
+          "date": "2026-12",
+          "count": 2003000
+        },
+        {
+          "name": "프로미스나인",
+          "group": "fromis_9",
+          "date": "2026-12",
+          "count": 1848000
+        },
+        {
+          "name": "키키",
+          "group": "KiiiKiii",
+          "date": "2026-12",
+          "count": 1823000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 1773000
+        },
+        {
+          "name": "튜이드",
+          "group": "TUIDE",
+          "date": "2026-12",
+          "count": 1436000
+        },
+        {
+          "name": "리센느",
+          "group": "RESCENE",
+          "date": "2026-12",
+          "count": 1346000
+        },
+        {
+          "name": "비비지",
+          "group": "VIVIZ",
+          "date": "2026-12",
+          "count": 1274000
+        },
+        {
+          "name": "빌리",
+          "group": "Billlie",
+          "date": "2026-12",
+          "count": 1162000
+        },
+        {
+          "name": "오마이걸",
+          "group": "OH MY GIRL",
+          "date": "2026-12",
+          "count": 1141000
+        },
+        {
+          "name": "트리플에스",
+          "group": "tripleS",
+          "date": "2026-12",
+          "count": 1125000
+        },
+        {
+          "name": "언차일드",
+          "group": "UNCHILD",
+          "date": "2026-12",
+          "count": 1087000
+        },
+        {
+          "name": "에이투오 라이트",
+          "group": "A2O LITE",
+          "date": "2026-12",
+          "count": 1063000
+        },
         {
           "name": "블랙핑크",
           "group": "BLACKPINK",
@@ -3020,193 +3208,13 @@
           "group": "Weeekly",
           "date": "2026-11",
           "count": 1040000
-        },
-        {
-          "name": "블랙핑크",
-          "group": "BLACKPINK",
-          "date": "2026-10",
-          "count": 57570000
-        },
-        {
-          "name": "트와이스",
-          "group": "TWICE",
-          "date": "2026-10",
-          "count": 29910000
-        },
-        {
-          "name": "있지",
-          "group": "ITZY",
-          "date": "2026-10",
-          "count": 19190000
-        },
-        {
-          "name": "에스파",
-          "group": "aespa",
-          "date": "2026-10",
-          "count": 16990000
-        },
-        {
-          "name": "아이들",
-          "group": "i-dle",
-          "date": "2026-10",
-          "count": 13100000
-        },
-        {
-          "name": "뉴진스",
-          "group": "NewJeans",
-          "date": "2026-10",
-          "count": 12850000
-        },
-        {
-          "name": "레드벨벳",
-          "group": "Red Velvet",
-          "date": "2026-10",
-          "count": 11520000
-        },
-        {
-          "name": "르세라핌",
-          "group": "LE SSERAFIM",
-          "date": "2026-10",
-          "count": 11240000
-        },
-        {
-          "name": "베이비몬스터",
-          "group": "BABYMONSTER",
-          "date": "2026-10",
-          "count": 10490000
-        },
-        {
-          "name": "아일릿",
-          "group": "ILLIT",
-          "date": "2026-10",
-          "count": 8380000
-        },
-        {
-          "name": "아이브",
-          "group": "IVE",
-          "date": "2026-10",
-          "count": 6988000
-        },
-        {
-          "name": "엔믹스",
-          "group": "NMIXX",
-          "date": "2026-10",
-          "count": 6142000
-        },
-        {
-          "name": "하츠투하츠",
-          "group": "Hearts2Hearts",
-          "date": "2026-10",
-          "count": 6014000
-        },
-        {
-          "name": "케플러",
-          "group": "Kep1er",
-          "date": "2026-10",
-          "count": 3495000
-        },
-        {
-          "name": "미야오",
-          "group": "MEOVV",
-          "date": "2026-10",
-          "count": 3312000
-        },
-        {
-          "name": "키스오브라이프",
-          "group": "KISS OF LIFE",
-          "date": "2026-10",
-          "count": 2993000
-        },
-        {
-          "name": "이즈나",
-          "group": "izna",
-          "date": "2026-10",
-          "count": 2101000
-        },
-        {
-          "name": "유니스",
-          "group": "UNIS",
-          "date": "2026-10",
-          "count": 2064000
-        },
-        {
-          "name": "스테이씨",
-          "group": "STAYC",
-          "date": "2026-10",
-          "count": 2024000
-        },
-        {
-          "name": "프로미스나인",
-          "group": "fromis_9",
-          "date": "2026-10",
-          "count": 1852000
-        },
-        {
-          "name": "키키",
-          "group": "KiiiKiii",
-          "date": "2026-10",
-          "count": 1744000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 1743000
-        },
-        {
-          "name": "비비지",
-          "group": "VIVIZ",
-          "date": "2026-10",
-          "count": 1279000
-        },
-        {
-          "name": "튜이드",
-          "group": "TUIDE",
-          "date": "2026-10",
-          "count": 1236000
-        },
-        {
-          "name": "리센느",
-          "group": "RESCENE",
-          "date": "2026-10",
-          "count": 1229000
-        },
-        {
-          "name": "빌리",
-          "group": "Billlie",
-          "date": "2026-10",
-          "count": 1158000
-        },
-        {
-          "name": "오마이걸",
-          "group": "OH MY GIRL",
-          "date": "2026-10",
-          "count": 1149000
-        },
-        {
-          "name": "트리플에스",
-          "group": "tripleS",
-          "date": "2026-10",
-          "count": 1101000
-        },
-        {
-          "name": "위클리",
-          "group": "Weeekly",
-          "date": "2026-10",
-          "count": 1046000
-        },
-        {
-          "name": "언차일드",
-          "group": "UNCHILD",
-          "date": "2026-10",
-          "count": 1042000
         }
       ]
     },
     "남자_웨이보": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -3240,10 +3248,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 5683710
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 2156070
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 1535327
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 1200028
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 1157546
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 970697
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 919278
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 894021
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 765483
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 755653
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 751640
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 694112
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 606850
+        },
+        {
+          "name": "템페스트",
+          "group": "TEMPEST",
+          "date": "2026-12",
+          "count": 536482
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 520649
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 485701
+        },
+        {
+          "name": "앤더블",
+          "group": "AND2BLE",
+          "date": "2026-12",
+          "count": 469083
+        },
+        {
+          "name": "A2O SOUL",
+          "group": "A2O SOUL",
+          "date": "2026-12",
+          "count": 322089
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 282192
+        },
+        {
+          "name": "나우즈",
+          "group": "NOWZ",
+          "date": "2026-12",
+          "count": 223053
+        },
+        {
+          "name": "이븐",
+          "group": "EVNNE",
+          "date": "2026-12",
+          "count": 221559
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 218349
+        },
+        {
+          "name": "킥플립",
+          "group": "KickFlip",
+          "date": "2026-12",
+          "count": 215385
+        },
+        {
+          "name": "에이비식스",
+          "group": "AB6IX",
+          "date": "2026-12",
+          "count": 213463
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 211803
+        },
+        {
+          "name": "넥스지",
+          "group": "NEXZ",
+          "date": "2026-12",
+          "count": 211442
+        },
+        {
+          "name": "파우",
+          "group": "POW",
+          "date": "2026-12",
+          "count": 179024
+        },
+        {
+          "name": "크래비티",
+          "group": "CRAVITY",
+          "date": "2026-12",
+          "count": 168525
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 168442
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 166276
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -3423,193 +3612,13 @@
           "group": "YOUNITE",
           "date": "2026-11",
           "count": 161842
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 5677462
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 2155296
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 1519280
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 1143901
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 1128060
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 968017
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 926896
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 879464
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 753662
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 752606
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 748601
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 682491
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 607157
-        },
-        {
-          "name": "템페스트",
-          "group": "TEMPEST",
-          "date": "2026-10",
-          "count": 537071
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 517267
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 478127
-        },
-        {
-          "name": "앤더블",
-          "group": "AND2BLE",
-          "date": "2026-10",
-          "count": 460183
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 277214
-        },
-        {
-          "name": "나우즈",
-          "group": "NOWZ",
-          "date": "2026-10",
-          "count": 223642
-        },
-        {
-          "name": "이븐",
-          "group": "EVNNE",
-          "date": "2026-10",
-          "count": 222001
-        },
-        {
-          "name": "킥플립",
-          "group": "KickFlip",
-          "date": "2026-10",
-          "count": 215509
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 214199
-        },
-        {
-          "name": "에이비식스",
-          "group": "AB6IX",
-          "date": "2026-10",
-          "count": 213550
-        },
-        {
-          "name": "넥스지",
-          "group": "NEXZ",
-          "date": "2026-10",
-          "count": 211239
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 210334
-        },
-        {
-          "name": "파우",
-          "group": "POW",
-          "date": "2026-10",
-          "count": 179363
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 168608
-        },
-        {
-          "name": "크래비티",
-          "group": "CRAVITY",
-          "date": "2026-10",
-          "count": 167724
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 166307
-        },
-        {
-          "name": "유나이트",
-          "group": "YOUNITE",
-          "date": "2026-10",
-          "count": 161989
         }
       ]
     },
     "남자_차오화": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -3643,10 +3652,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 1580000
+        },
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 1023000
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 767000
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 664000
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 626000
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 595000
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 562000
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 523000
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 450000
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 399000
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 323000
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 295000
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 240000
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 163000
+        },
+        {
+          "name": "앤더블",
+          "group": "AND2BLE",
+          "date": "2026-12",
+          "count": 150000
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 118000
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 88000
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 73000
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 62000
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 57000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 55000
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 54000
+        },
+        {
+          "name": "아스트로",
+          "group": "ASTRO",
+          "date": "2026-12",
+          "count": 53000
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 45000
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 42000
+        },
+        {
+          "name": "넥스지",
+          "group": "NEXZ",
+          "date": "2026-12",
+          "count": 40000
+        },
+        {
+          "name": "에스에프나인",
+          "group": "SF9",
+          "date": "2026-12",
+          "count": 38000
+        },
+        {
+          "name": "템페스트",
+          "group": "TEMPEST",
+          "date": "2026-12",
+          "count": 35000
+        },
+        {
+          "name": "에이비식스",
+          "group": "AB6IX",
+          "date": "2026-12",
+          "count": 35000
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 33000
+        },
         {
           "name": "세븐틴",
           "group": "SEVENTEEN",
@@ -3826,193 +4016,13 @@
           "group": "PENTAGON",
           "date": "2026-11",
           "count": 33000
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 1583000
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 1019000
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 761000
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 628000
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 621000
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 596000
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 561000
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 523000
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 440000
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 402000
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 321000
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 285000
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 239000
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 160000
-        },
-        {
-          "name": "앤더블",
-          "group": "AND2BLE",
-          "date": "2026-10",
-          "count": 143000
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 116000
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 88000
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 71000
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 62000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 55000
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 54000
-        },
-        {
-          "name": "아스트로",
-          "group": "ASTRO",
-          "date": "2026-10",
-          "count": 53000
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 53000
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 45000
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 40000
-        },
-        {
-          "name": "넥스지",
-          "group": "NEXZ",
-          "date": "2026-10",
-          "count": 40000
-        },
-        {
-          "name": "에스에프나인",
-          "group": "SF9",
-          "date": "2026-10",
-          "count": 38000
-        },
-        {
-          "name": "템페스트",
-          "group": "TEMPEST",
-          "date": "2026-10",
-          "count": 36000
-        },
-        {
-          "name": "에이비식스",
-          "group": "AB6IX",
-          "date": "2026-10",
-          "count": 35000
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 33000
         }
       ]
     },
     "남자_빌리빌리": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -4046,10 +4056,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 2158845
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 1814031
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 953941
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 758279
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 717683
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 686421
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 587866
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 568262
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 467003
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 466945
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 427764
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 272153
+        },
+        {
+          "name": "앤더블",
+          "group": "AND2BLE",
+          "date": "2026-12",
+          "count": 255077
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 238129
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 200221
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 153925
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 148804
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 106790
+        },
+        {
+          "name": "넥스지",
+          "group": "NEXZ",
+          "date": "2026-12",
+          "count": 95664
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 93397
+        },
+        {
+          "name": "A2O SOUL",
+          "group": "A2O SOUL",
+          "date": "2026-12",
+          "count": 84360
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 69137
+        },
+        {
+          "name": "크래비티",
+          "group": "CRAVITY",
+          "date": "2026-12",
+          "count": 66205
+        },
+        {
+          "name": "킥플립",
+          "group": "KickFlip",
+          "date": "2026-12",
+          "count": 54557
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 48082
+        },
+        {
+          "name": "템페스트",
+          "group": "TEMPEST",
+          "date": "2026-12",
+          "count": 43019
+        },
+        {
+          "name": "클로즈 유어 아이즈",
+          "group": "CLOSE YOUR EYES",
+          "date": "2026-12",
+          "count": 37112
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 35548
+        },
+        {
+          "name": "모디세이",
+          "group": "MODYSSEY",
+          "date": "2026-12",
+          "count": 31899
+        },
+        {
+          "name": "오브더블루",
+          "group": "oftheblue",
+          "date": "2026-12",
+          "count": 28352
+        },
         {
           "name": "세븐틴",
           "group": "SEVENTEEN",
@@ -4229,193 +4420,13 @@
           "group": "MONSTA X",
           "date": "2026-11",
           "count": 27828
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 2159254
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 1687055
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 941798
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 752599
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 699204
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 685498
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 567773
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 567540
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 470459
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 465699
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 424131
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 271318
-        },
-        {
-          "name": "앤더블",
-          "group": "AND2BLE",
-          "date": "2026-10",
-          "count": 244895
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 235160
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 191353
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 150634
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 138606
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 105046
-        },
-        {
-          "name": "넥스지",
-          "group": "NEXZ",
-          "date": "2026-10",
-          "count": 94423
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 82099
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 68573
-        },
-        {
-          "name": "크래비티",
-          "group": "CRAVITY",
-          "date": "2026-10",
-          "count": 64183
-        },
-        {
-          "name": "A2O SOUL",
-          "group": "A2O SOUL",
-          "date": "2026-10",
-          "count": 54380
-        },
-        {
-          "name": "킥플립",
-          "group": "KickFlip",
-          "date": "2026-10",
-          "count": 53695
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 46724
-        },
-        {
-          "name": "템페스트",
-          "group": "TEMPEST",
-          "date": "2026-10",
-          "count": 43192
-        },
-        {
-          "name": "클로즈 유어 아이즈",
-          "group": "CLOSE YOUR EYES",
-          "date": "2026-10",
-          "count": 35603
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 35402
-        },
-        {
-          "name": "모디세이",
-          "group": "MODYSSEY",
-          "date": "2026-10",
-          "count": 30679
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 27697
         }
       ]
     },
     "남자_QQ뮤직": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -4449,10 +4460,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 2847000
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 2135000
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 1439000
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 1082000
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 785000
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 776000
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 772000
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 758000
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 581000
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 490000
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 331000
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 315000
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 305000
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 227000
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 213000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 169000
+        },
+        {
+          "name": "아스트로",
+          "group": "ASTRO",
+          "date": "2026-12",
+          "count": 158000
+        },
+        {
+          "name": "데이식스",
+          "group": "DAY6",
+          "date": "2026-12",
+          "count": 132000
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 126000
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 114000
+        },
+        {
+          "name": "앤더블",
+          "group": "AND2BLE",
+          "date": "2026-12",
+          "count": 109000
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 104000
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 100000
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 93000
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 83000
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 77000
+        },
+        {
+          "name": "크래비티",
+          "group": "CRAVITY",
+          "date": "2026-12",
+          "count": 66000
+        },
+        {
+          "name": "에스에프나인",
+          "group": "SF9",
+          "date": "2026-12",
+          "count": 64000
+        },
+        {
+          "name": "에이비식스",
+          "group": "AB6IX",
+          "date": "2026-12",
+          "count": 57000
+        },
+        {
+          "name": "A2O SOUL",
+          "group": "A2O SOUL",
+          "date": "2026-12",
+          "count": 56000
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -4632,193 +4824,13 @@
           "group": "A2O SOUL",
           "date": "2026-11",
           "count": 51000
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 2832000
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 2131000
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 1438000
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 1019000
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 773000
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 770000
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 769000
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 756000
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 565000
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 488000
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 320000
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 312000
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 306000
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 222000
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 213000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 168000
-        },
-        {
-          "name": "아스트로",
-          "group": "ASTRO",
-          "date": "2026-10",
-          "count": 159000
-        },
-        {
-          "name": "데이식스",
-          "group": "DAY6",
-          "date": "2026-10",
-          "count": 131000
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 115000
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 111000
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 103000
-        },
-        {
-          "name": "앤더블",
-          "group": "AND2BLE",
-          "date": "2026-10",
-          "count": 102000
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 99000
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 92000
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 82000
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 72000
-        },
-        {
-          "name": "크래비티",
-          "group": "CRAVITY",
-          "date": "2026-10",
-          "count": 65000
-        },
-        {
-          "name": "에스에프나인",
-          "group": "SF9",
-          "date": "2026-10",
-          "count": 63000
-        },
-        {
-          "name": "에이비식스",
-          "group": "AB6IX",
-          "date": "2026-10",
-          "count": 57000
-        },
-        {
-          "name": "원어스",
-          "group": "ONEUS",
-          "date": "2026-10",
-          "count": 51000
         }
       ]
     },
     "남자_X(트위터)": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -4852,10 +4864,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 45314038
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 13662467
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 11846651
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 11768994
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 10786032
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 9617484
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 8421341
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 4950859
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 4761107
+        },
+        {
+          "name": "아스트로",
+          "group": "ASTRO",
+          "date": "2026-12",
+          "count": 4320666
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 2463147
+        },
+        {
+          "name": "데이식스",
+          "group": "DAY6",
+          "date": "2026-12",
+          "count": 2185222
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 1695583
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 1650361
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 1153957
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 1134517
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 1100126
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 922100
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 883490
+        },
+        {
+          "name": "원어스",
+          "group": "ONEUS",
+          "date": "2026-12",
+          "count": 754319
+        },
+        {
+          "name": "에스에프나인",
+          "group": "SF9",
+          "date": "2026-12",
+          "count": 749730
+        },
+        {
+          "name": "크래비티",
+          "group": "CRAVITY",
+          "date": "2026-12",
+          "count": 611426
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 598097
+        },
+        {
+          "name": "에이비식스",
+          "group": "AB6IX",
+          "date": "2026-12",
+          "count": 534282
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 520858
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 479030
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 444468
+        },
+        {
+          "name": "씨아이엑스",
+          "group": "CIX",
+          "date": "2026-12",
+          "count": 382365
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 381256
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 356669
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -5035,193 +5228,13 @@
           "group": "LNGSHOT",
           "date": "2026-11",
           "count": 350071
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 45351093
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 13716134
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 11855061
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 11796158
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 10806711
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 9638036
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 8436567
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 4934866
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 4772429
-        },
-        {
-          "name": "아스트로",
-          "group": "ASTRO",
-          "date": "2026-10",
-          "count": 4334479
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 2466276
-        },
-        {
-          "name": "데이식스",
-          "group": "DAY6",
-          "date": "2026-10",
-          "count": 2191753
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 1697699
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 1508817
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 1157122
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 1137304
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 1110572
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 915128
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 878232
-        },
-        {
-          "name": "원어스",
-          "group": "ONEUS",
-          "date": "2026-10",
-          "count": 756833
-        },
-        {
-          "name": "에스에프나인",
-          "group": "SF9",
-          "date": "2026-10",
-          "count": 751852
-        },
-        {
-          "name": "크래비티",
-          "group": "CRAVITY",
-          "date": "2026-10",
-          "count": 612769
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 597457
-        },
-        {
-          "name": "에이비식스",
-          "group": "AB6IX",
-          "date": "2026-10",
-          "count": 536389
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 493784
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 479238
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 440442
-        },
-        {
-          "name": "씨아이엑스",
-          "group": "CIX",
-          "date": "2026-10",
-          "count": 384169
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 354969
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 331555
         }
       ]
     },
     "남자_유튜브": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -5255,10 +5268,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 87000000
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 26000000
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 18300000
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 15000000
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 14200000
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 8720000
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 8660000
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 8110000
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 7180000
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 6140000
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 5690000
+        },
+        {
+          "name": "아스트로",
+          "group": "ASTRO",
+          "date": "2026-12",
+          "count": 5510000
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 2750000
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 2710000
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 2620000
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 2410000
+        },
+        {
+          "name": "데이식스",
+          "group": "DAY6",
+          "date": "2026-12",
+          "count": 2290000
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 2240000
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 2230000
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 2120000
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 1820000
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 1690000
+        },
+        {
+          "name": "원어스",
+          "group": "ONEUS",
+          "date": "2026-12",
+          "count": 1590000
+        },
+        {
+          "name": "엑스러브",
+          "group": "XLOV",
+          "date": "2026-12",
+          "count": 1370000
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 1280000
+        },
+        {
+          "name": "에잇턴",
+          "group": "8TURN",
+          "date": "2026-12",
+          "count": 1280000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 1270000
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 1230000
+        },
+        {
+          "name": "싸이커스",
+          "group": "xikers",
+          "date": "2026-12",
+          "count": 1120000
+        },
+        {
+          "name": "씨아이엑스",
+          "group": "CIX",
+          "date": "2026-12",
+          "count": 1000000
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -5438,193 +5632,13 @@
           "group": "CIX",
           "date": "2026-11",
           "count": 1000000
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 86400000
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 25600000
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 18100000
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 14700000
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 14000000
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 8660000
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 8080000
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 7630000
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 7120000
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 5830000
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 5680000
-        },
-        {
-          "name": "아스트로",
-          "group": "ASTRO",
-          "date": "2026-10",
-          "count": 5510000
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 2620000
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 2540000
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 2380000
-        },
-        {
-          "name": "데이식스",
-          "group": "DAY6",
-          "date": "2026-10",
-          "count": 2290000
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 2230000
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 2190000
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 2150000
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 2120000
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 1790000
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 1690000
-        },
-        {
-          "name": "원어스",
-          "group": "ONEUS",
-          "date": "2026-10",
-          "count": 1590000
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 1270000
-        },
-        {
-          "name": "에잇턴",
-          "group": "8TURN",
-          "date": "2026-10",
-          "count": 1270000
-        },
-        {
-          "name": "엑스러브",
-          "group": "XLOV",
-          "date": "2026-10",
-          "count": 1270000
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 1220000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 1220000
-        },
-        {
-          "name": "싸이커스",
-          "group": "xikers",
-          "date": "2026-10",
-          "count": 1090000
-        },
-        {
-          "name": "씨아이엑스",
-          "group": "CIX",
-          "date": "2026-10",
-          "count": 1000000
         }
       ]
     },
     "남자_스포티파이": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2024-03",
           "2024-04",
@@ -5658,10 +5672,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 29983239
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 12540064
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 10423191
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 9977569
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 7991527
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 7304771
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 4944570
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 4589899
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 3258344
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 2752797
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 2662193
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 2255175
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 2220482
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 2220156
+        },
+        {
+          "name": "데이식스",
+          "group": "DAY6",
+          "date": "2026-12",
+          "count": 2172174
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 2149928
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 2038504
+        },
+        {
+          "name": "엑스러브",
+          "group": "XLOV",
+          "date": "2026-12",
+          "count": 1655416
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 1521349
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 1236784
+        },
+        {
+          "name": "A2O SOUL",
+          "group": "A2O SOUL",
+          "date": "2026-12",
+          "count": 1165759
+        },
+        {
+          "name": "플레이브",
+          "group": "PLAVE",
+          "date": "2026-12",
+          "count": 1161965
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 821021
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 790420
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 765941
+        },
+        {
+          "name": "넥스지",
+          "group": "NEXZ",
+          "date": "2026-12",
+          "count": 741462
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 604533
+        },
+        {
+          "name": "클로즈 유어 아이즈",
+          "group": "CLOSE YOUR EYES",
+          "date": "2026-12",
+          "count": 529899
+        },
+        {
+          "name": "더보이즈",
+          "group": "THE BOYZ",
+          "date": "2026-12",
+          "count": 520384
+        },
+        {
+          "name": "킥플립",
+          "group": "KickFlip",
+          "date": "2026-12",
+          "count": 474246
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -5841,193 +6036,13 @@
           "group": "ALPHA DRIVE ONE",
           "date": "2026-11",
           "count": 523953
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 30150640
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 10812512
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 9828952
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 9729461
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 7562716
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 6253937
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 4434876
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 4157334
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 3633381
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 2918878
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 2693784
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 2407036
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 2247964
-        },
-        {
-          "name": "데이식스",
-          "group": "DAY6",
-          "date": "2026-10",
-          "count": 2212566
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 2060170
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 1965930
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 1827232
-        },
-        {
-          "name": "엑스러브",
-          "group": "XLOV",
-          "date": "2026-10",
-          "count": 1620238
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 1432287
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 1295961
-        },
-        {
-          "name": "A2O SOUL",
-          "group": "A2O SOUL",
-          "date": "2026-10",
-          "count": 1194846
-        },
-        {
-          "name": "플레이브",
-          "group": "PLAVE",
-          "date": "2026-10",
-          "count": 1166545
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 1000554
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 892241
-        },
-        {
-          "name": "넥스지",
-          "group": "NEXZ",
-          "date": "2026-10",
-          "count": 784480
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 768808
-        },
-        {
-          "name": "킥플립",
-          "group": "KickFlip",
-          "date": "2026-10",
-          "count": 747881
-        },
-        {
-          "name": "클로즈 유어 아이즈",
-          "group": "CLOSE YOUR EYES",
-          "date": "2026-10",
-          "count": 743431
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 544961
-        },
-        {
-          "name": "더보이즈",
-          "group": "THE BOYZ",
-          "date": "2026-10",
-          "count": 454426
         }
       ]
     },
     "남자_인스타그램": {
       "meta": {
-        "latestMonth": "2026-11",
-        "prevMonth": "2026-10",
+        "latestMonth": "2026-12",
+        "prevMonth": "2026-11",
         "allMonths": [
           "2026-02",
           "2026-03",
@@ -6038,10 +6053,191 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ]
       },
       "data": [
+        {
+          "name": "방탄소년단",
+          "group": "BTS",
+          "date": "2026-12",
+          "count": 82370000
+        },
+        {
+          "name": "스트레이키즈",
+          "group": "Stray Kids",
+          "date": "2026-12",
+          "count": 33750000
+        },
+        {
+          "name": "엔하이픈",
+          "group": "ENHYPEN",
+          "date": "2026-12",
+          "count": 22780000
+        },
+        {
+          "name": "투모로우바이투게더",
+          "group": "TXT",
+          "date": "2026-12",
+          "count": 18640000
+        },
+        {
+          "name": "코르티스",
+          "group": "CORTIS",
+          "date": "2026-12",
+          "count": 17830000
+        },
+        {
+          "name": "세븐틴",
+          "group": "SEVENTEEN",
+          "date": "2026-12",
+          "count": 16080000
+        },
+        {
+          "name": "엔시티 일이칠",
+          "group": "NCT 127",
+          "date": "2026-12",
+          "count": 15180000
+        },
+        {
+          "name": "엔시티 드림",
+          "group": "NCT DREAM",
+          "date": "2026-12",
+          "count": 13000000
+        },
+        {
+          "name": "에이티즈",
+          "group": "ATEEZ",
+          "date": "2026-12",
+          "count": 12330000
+        },
+        {
+          "name": "트레저",
+          "group": "TREASURE",
+          "date": "2026-12",
+          "count": 7058000
+        },
+        {
+          "name": "몬스타엑스",
+          "group": "MONSTA X",
+          "date": "2026-12",
+          "count": 6405000
+        },
+        {
+          "name": "아스트로",
+          "group": "ASTRO",
+          "date": "2026-12",
+          "count": 6097000
+        },
+        {
+          "name": "라이즈",
+          "group": "RIIZE",
+          "date": "2026-12",
+          "count": 5347000
+        },
+        {
+          "name": "보이넥스트도어",
+          "group": "BOYNEXTDOOR",
+          "date": "2026-12",
+          "count": 4935000
+        },
+        {
+          "name": "제로베이스원",
+          "group": "ZEROBASEONE",
+          "date": "2026-12",
+          "count": 4559000
+        },
+        {
+          "name": "롱샷",
+          "group": "LNGSHOT",
+          "date": "2026-12",
+          "count": 4283000
+        },
+        {
+          "name": "투어스",
+          "group": "TWS",
+          "date": "2026-12",
+          "count": 4021000
+        },
+        {
+          "name": "아이콘",
+          "group": "Ikon",
+          "date": "2026-12",
+          "count": 3382000
+        },
+        {
+          "name": "피원하모니",
+          "group": "P1Harmony",
+          "date": "2026-12",
+          "count": 3177000
+        },
+        {
+          "name": "데이식스",
+          "group": "DAY6",
+          "date": "2026-12",
+          "count": 2788000
+        },
+        {
+          "name": "알파드라이브원",
+          "group": "ALPHA DRIVE ONE",
+          "date": "2026-12",
+          "count": 2617000
+        },
+        {
+          "name": "크래비티",
+          "group": "CRAVITY",
+          "date": "2026-12",
+          "count": 2078000
+        },
+        {
+          "name": "엑스디너리 히어로즈",
+          "group": "Xdinary Heroes",
+          "date": "2026-12",
+          "count": 2070000
+        },
+        {
+          "name": "엑스러브",
+          "group": "XLOV",
+          "date": "2026-12",
+          "count": 1999000
+        },
+        {
+          "name": "올데이프로젝트",
+          "group": "ALLDAY PROJECT",
+          "date": "2026-12",
+          "count": 1773000
+        },
+        {
+          "name": "원어스",
+          "group": "ONEUS",
+          "date": "2026-12",
+          "count": 1768000
+        },
+        {
+          "name": "펜타곤",
+          "group": "PENTAGON",
+          "date": "2026-12",
+          "count": 1731000
+        },
+        {
+          "name": "넥스지",
+          "group": "NEXZ",
+          "date": "2026-12",
+          "count": 1692000
+        },
+        {
+          "name": "소디엑",
+          "group": "XODIAC",
+          "date": "2026-12",
+          "count": 1543000
+        },
+        {
+          "name": "싸이커스",
+          "group": "xikers",
+          "date": "2026-12",
+          "count": 1425000
+        },
         {
           "name": "방탄소년단",
           "group": "BTS",
@@ -6221,186 +6417,6 @@
           "group": "xikers",
           "date": "2026-11",
           "count": 1417000
-        },
-        {
-          "name": "방탄소년단",
-          "group": "BTS",
-          "date": "2026-10",
-          "count": 82010000
-        },
-        {
-          "name": "스트레이키즈",
-          "group": "Stray Kids",
-          "date": "2026-10",
-          "count": 33700000
-        },
-        {
-          "name": "엔하이픈",
-          "group": "ENHYPEN",
-          "date": "2026-10",
-          "count": 22470000
-        },
-        {
-          "name": "투모로우바이투게더",
-          "group": "TXT",
-          "date": "2026-10",
-          "count": 18570000
-        },
-        {
-          "name": "코르티스",
-          "group": "CORTIS",
-          "date": "2026-10",
-          "count": 16670000
-        },
-        {
-          "name": "세븐틴",
-          "group": "SEVENTEEN",
-          "date": "2026-10",
-          "count": 16140000
-        },
-        {
-          "name": "엔시티 일이칠",
-          "group": "NCT 127",
-          "date": "2026-10",
-          "count": 15230000
-        },
-        {
-          "name": "엔시티 드림",
-          "group": "NCT DREAM",
-          "date": "2026-10",
-          "count": 12990000
-        },
-        {
-          "name": "에이티즈",
-          "group": "ATEEZ",
-          "date": "2026-10",
-          "count": 12060000
-        },
-        {
-          "name": "트레저",
-          "group": "TREASURE",
-          "date": "2026-10",
-          "count": 7056000
-        },
-        {
-          "name": "몬스타엑스",
-          "group": "MONSTA X",
-          "date": "2026-10",
-          "count": 6438000
-        },
-        {
-          "name": "아스트로",
-          "group": "ASTRO",
-          "date": "2026-10",
-          "count": 6159000
-        },
-        {
-          "name": "라이즈",
-          "group": "RIIZE",
-          "date": "2026-10",
-          "count": 5251000
-        },
-        {
-          "name": "보이넥스트도어",
-          "group": "BOYNEXTDOOR",
-          "date": "2026-10",
-          "count": 4767000
-        },
-        {
-          "name": "제로베이스원",
-          "group": "ZEROBASEONE",
-          "date": "2026-10",
-          "count": 4553000
-        },
-        {
-          "name": "롱샷",
-          "group": "LNGSHOT",
-          "date": "2026-10",
-          "count": 3898000
-        },
-        {
-          "name": "투어스",
-          "group": "TWS",
-          "date": "2026-10",
-          "count": 3631000
-        },
-        {
-          "name": "아이콘",
-          "group": "Ikon",
-          "date": "2026-10",
-          "count": 3399000
-        },
-        {
-          "name": "피원하모니",
-          "group": "P1Harmony",
-          "date": "2026-10",
-          "count": 3170000
-        },
-        {
-          "name": "데이식스",
-          "group": "DAY6",
-          "date": "2026-10",
-          "count": 2805000
-        },
-        {
-          "name": "알파드라이브원",
-          "group": "ALPHA DRIVE ONE",
-          "date": "2026-10",
-          "count": 2606000
-        },
-        {
-          "name": "크래비티",
-          "group": "CRAVITY",
-          "date": "2026-10",
-          "count": 2099000
-        },
-        {
-          "name": "엑스디너리 히어로즈",
-          "group": "Xdinary Heroes",
-          "date": "2026-10",
-          "count": 2073000
-        },
-        {
-          "name": "엑스러브",
-          "group": "XLOV",
-          "date": "2026-10",
-          "count": 1934000
-        },
-        {
-          "name": "원어스",
-          "group": "ONEUS",
-          "date": "2026-10",
-          "count": 1783000
-        },
-        {
-          "name": "올데이프로젝트",
-          "group": "ALLDAY PROJECT",
-          "date": "2026-10",
-          "count": 1743000
-        },
-        {
-          "name": "펜타곤",
-          "group": "PENTAGON",
-          "date": "2026-10",
-          "count": 1742000
-        },
-        {
-          "name": "넥스지",
-          "group": "NEXZ",
-          "date": "2026-10",
-          "count": 1559000
-        },
-        {
-          "name": "소디엑",
-          "group": "XODIAC",
-          "date": "2026-10",
-          "count": 1551000
-        },
-        {
-          "name": "싸이커스",
-          "group": "xikers",
-          "date": "2026-10",
-          "count": 1404000
         }
       ]
     }
