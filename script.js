@@ -247,7 +247,7 @@ async function loadStaticInitialData(gender, sns) {
     try {
         // 메모리 캐시에 있으면 fetch 생략
         if (!staticDataCache) {
-            const response = await fetch('/data/initial-data.json');
+            const response = await fetch('/data/initial-data.json?v=202612');
             if (!response.ok) return null;
             staticDataCache = await response.json();
         }
